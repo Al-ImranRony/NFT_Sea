@@ -1,0 +1,92 @@
+# The Xcode project is generated from this file with XcodeGen (https://github.com/yonaskolb/XcodeGen).
+# The generated NFTSea.xcodeproj is committed so the repo opens without any tooling; after changing
+# this file or adding a source file, run `xcodegen generate` and commit the result.
+
+name: NFTSea
+
+options:
+  bundleIdPrefix: com.ron
+  deploymentTarget:
+    iOS: "15.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.1.0"
+    CURRENT_PROJECT_VERSION: 2
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+    # The signing team. Change this to your own Team ID to run on a device; the simulator does not
+    # need it.
+    DEVELOPMENT_TEAM: F2XURX372U
+
+packages:
+  web3swift:
+    url: https://github.com/web3swift-team/web3swift.git
+    exactVersion: 3.4.2
+  Tabman:
+    url: https://github.com/uias/Tabman.git
+    from: 4.0.1
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk.git
+    from: 13.3.0
+
+targets:
+  NFTSea:
+    type: application
+    platform: iOS
+    sources:
+      - path: NFTSea
+    dependencies:
+      - package: web3swift
+      - package: Tabman
+      - package: Firebase
+        product: FirebaseFirestore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ron.NFTSea
+        INFOPLIST_FILE: NFTSea/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  NFTSeaTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: NFTSeaTests
+    dependencies:
+      - target: NFTSea
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.ron.NFTSeaTests
+
+  NFTSeaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: NFTSeaUITests
+    dependencies:
+      - target: NFTSea
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.ron.NFTSeaUITests
+
+schemes:
+  NFTSea:
+    build:
+      targets:
+        NFTSea: all
+        NFTSeaTests: [test]
+        NFTSeaUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - NFTSeaTests
+        - NFTSeaUITests

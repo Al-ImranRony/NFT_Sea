@@ -13,61 +13,41 @@ import AVFoundation
 class SplashViewController: UIViewController {
     
     var alreadySplashShowed = false
-    let playerController = AVPlayerViewController()
     
     override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
         playVideo()
     }
 
     
     private func playVideo() {
         guard let path = Bundle.main.path(forResource: "splashVideo", ofType: "mp4") else {
-            debugPrint("Splash koi ?")
+            goToLoginOrHomePage()
             return
         }
-        
+
         let player = AVPlayer(url: URL(fileURLWithPath: path))
         let playerLayer = AVPlayerLayer(player: player)
         playerLayer.frame = self.view.bounds
         playerLayer.videoGravity = .resizeAspectFill
         self.view.layer.addSublayer(playerLayer)
-        
-        NotificationCenter.default.addObserver(self, selector: #selector(playerDidFinishPlaying), name: NSNotification.Name.AVPlayerItemDidPlayToEndTime, object: playerController.player?.currentItem)
 
+        for name in [NSNotification.Name.AVPlayerItemDidPlayToEndTime, .AVPlayerItemFailedToPlayToEndTime] {
+            NotificationCenter.default.addObserver(self, selector: #selector(goToLoginOrHomePage), name: name, object: player.currentItem)
+        }
         player.play()
     }
-    
-    
-    @objc func playerDidFinishPlaying(note: NSNotification) {
-        print("Method , video is finished ")
-        playerController.view.removeFromSuperview()
-        self.goToLoginOrHomePage()
-    }
-    
-    private func goToLoginOrHomePage() {
+
+    @objc private func goToLoginOrHomePage() {
         if alreadySplashShowed {
             return
         }
         alreadySplashShowed = true
-        
-        let authenticatedUser = UserDefaults.standard.string(forKey: "userId")
-        let storyboard = UIStoryboard(name: "Main", bundle: nil)
-        
-        //TODO: try push nav, dismiss splash
 
-        
-        if((authenticatedUser) != nil){
-            
-            let homeTabBarController = HomeTabBarViewController()
-            navigationController?.isNavigationBarHidden = true
-            navigationController?.pushViewController(homeTabBarController, animated: true)
-        }
-        else{
-            let loginVC = storyboard.instantiateViewController(withIdentifier: "loginVC") as! LoginViewController
-            navigationController?.isNavigationBarHidden = true
-            navigationController?.pushViewController(loginVC, animated: true)
+        if WalletService.shared.address != nil {
+            SceneDelegate.show(HomeTabBarViewController(), from: view)
+        } else {
+            SceneDelegate.show(storyBoard.instantiateViewController(withIdentifier: "loginVC"), from: view)
         }
     }
-        
-    
 }

@@ -30,7 +30,6 @@ class AssetCollectionViewCell: UICollectionViewCell {
     }
     
     public func fetchDataCollection() {
-        print("Name: ", assetLabel.text)
     }
 
 }

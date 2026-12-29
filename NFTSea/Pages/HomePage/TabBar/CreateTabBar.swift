@@ -28,7 +28,6 @@ class CreateTabBar: UITabBar {
     
     override init(frame: CGRect) {
         super.init(frame: frame)
-        print("initializer called")
         setupCreateButton()
     }
     
@@ -56,6 +55,7 @@ class CreateTabBar: UITabBar {
         let middleButtonWidth = middleButtonSize.width
         let middleButtonHeight = middleButtonSize.height
         createButton = UIButton(frame: CGRect(x: 0, y: 0, width: middleButtonWidth, height: middleButtonHeight))
+        createButton.accessibilityLabel = "Create NFT"
         setCreateButtonFrame()
 
         addSubview(createButton)

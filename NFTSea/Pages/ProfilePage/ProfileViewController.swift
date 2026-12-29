@@ -7,7 +7,6 @@
 
 import UIKit
 import Pageboy
-import Tabman
 
 
 class ProfileViewController: UIViewController {
@@ -17,7 +16,8 @@ class ProfileViewController: UIViewController {
     @IBOutlet weak var profileNameLabel: UILabel!
     @IBOutlet weak var publicAddressButton: UIButton!
     
-    let pageVC = PagerViewController()
+    private let balanceLabel = Theme.label("", size: 15, bold: true)
+
     @IBOutlet weak var pagerViewHeightConstraint: NSLayoutConstraint!
     
     override func viewDidLoad() {
@@ -27,18 +27,17 @@ class ProfileViewController: UIViewController {
         setupDPEditButton()
         setupProfileNameLabel()
         setupPublicAddressButton()
+        setupBalanceAndMenu()
         
         getPagerViewHeight()
     }
     
-//    override func viewDidLayoutSubviews() {
-//        super.viewDidLayoutSubviews()
-//
-//        setProfileImageViewFrame()
-//
-//        self.view.layoutIfNeeded()
-//    }
     
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        loadBalance()
+    }
+
     private func setupProfileImageView() {
         let imageViewSize = getProfileImageViewSize()
         let imageViewWidth = imageViewSize.width
@@ -55,20 +54,11 @@ class ProfileViewController: UIViewController {
     
     private func getProfileImage() -> UIImage {
         let image = UIImage(named: "asset1")
-//        image =
         return image!
     }
     
     private func getProfileImageViewSize() -> CGSize {
         return CGSize(width: 120, height: 120)
-//        let deviceTypeTab = DeviceHandler.isIpad()
-//        if (deviceTypeTab) {
-//            return CGSize(width: 84, height: 84)
-//        } else if (!DeviceHandler.isNotchedDevice()) {
-//            return CGSize(width: 48, height: 48)
-//        } else {
-//            return CGSize(width: 44, height: 44)
-//        }
     }
     
     private func setProfileImageViewFrame() {
@@ -80,13 +70,6 @@ class ProfileViewController: UIViewController {
     
     private func getProfileImageViewFlotedPartHeight() ->  CGFloat {
         return 110
-//        if (DeviceHandler.isIpad()) {
-//            return 38
-//        } else if (!DeviceHandler.isNotchedDevice()) {
-//            return 14
-//        } else {
-//            return 7
-//        }
     }
     
     private func setupDPEditButton() {
@@ -101,7 +84,7 @@ class ProfileViewController: UIViewController {
     }
     
     @objc private func editButtonAction(sender: UIButton){
-        print("Upload image...")
+        editName()
     }
     
     private func getEditButtonSize() -> CGSize {
@@ -120,21 +103,91 @@ class ProfileViewController: UIViewController {
     }
     
     private func setupProfileNameLabel() {
-        profileNameLabel.text = "currentUser.userName"
+        profileNameLabel.text = ProfileStore.shared.displayName
         profileNameLabel.textColor = .white
         profileNameLabel.font = UIFont(name: "SourceSansPro-SemiBold", size: 24)
     }
     
-    public func setupPublicAddressButton() {
-        publicAddressButton.setTitle("currentUser.uid-aasdlkkjadlkj", for: .normal)
+    private func setupPublicAddressButton() {
+        publicAddressButton.setTitle(WalletService.shared.address.map(Self.shortened), for: .normal)
+        publicAddressButton.accessibilityLabel = "Copy wallet address"
+        publicAddressButton.accessibilityIdentifier = "copyAddress"
         publicAddressButton.backgroundColor = UIColor(red: 255/255, green: 255/255, blue: 255/255, alpha: 0.1)
         publicAddressButton.layer.cornerRadius = 15
     }
-    
-    @IBAction func didPressPubKeyButton(_ sender: Any) {
-        print("Public address will be copied...")
+
+    /// 0x1234…abcd: enough to recognise an address by.
+    static func shortened(_ address: String) -> String {
+        address.count > 12 ? "\(address.prefix(6))…\(address.suffix(4))" : address
     }
-    
+
+    @IBAction func didPressPubKeyButton(_ sender: Any) {
+        guard let address = WalletService.shared.address else { return }
+        UIPasteboard.general.string = address
+        showMessage("Address copied", address)
+    }
+
+    private func setupBalanceAndMenu() {
+        balanceLabel.textAlignment = .right
+        balanceLabel.accessibilityIdentifier = "balance"
+        let menuButton = UIButton(type: .system)
+        menuButton.setImage(UIImage(systemName: "ellipsis.circle"), for: .normal)
+        menuButton.tintColor = .white
+        menuButton.accessibilityLabel = "Wallet options"
+        menuButton.showsMenuAsPrimaryAction = true
+        menuButton.menu = UIMenu(children: [
+            UIAction(title: "Edit name", image: UIImage(systemName: "pencil")) { [weak self] _ in self?.editName() },
+            UIAction(title: "Remove wallet", image: UIImage(systemName: "trash"), attributes: .destructive) { [weak self] _ in self?.confirmRemoval() },
+        ])
+        let row = UIStackView(arrangedSubviews: [balanceLabel, menuButton])
+        row.spacing = 10
+        row.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(row)
+        NSLayoutConstraint.activate([
+            row.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 8),
+            row.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+            menuButton.widthAnchor.constraint(equalToConstant: 44),
+            menuButton.heightAnchor.constraint(equalToConstant: 44),
+        ])
+    }
+
+    private func loadBalance() {
+        guard let address = WalletService.shared.address else { return }
+        let config = ChainConfig.current
+        Task { [weak self] in
+            let balance = try? await EthereumRPC(url: config.rpcURL).balance(of: address)
+            await MainActor.run { self?.balanceLabel.text = balance?.etherString() ?? "Balance unavailable" }
+        }
+    }
+
+    private func editName() {
+        let alert = UIAlertController(title: "Display name", message: nil, preferredStyle: .alert)
+        alert.addTextField { $0.placeholder = "Name" }
+        alert.addAction(UIAlertAction(title: "Cancel", style: .cancel))
+        alert.addAction(UIAlertAction(title: "Save", style: .default) { [weak self, weak alert] _ in
+            let name = alert?.textFields?.first?.text?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            guard !name.isEmpty, let address = WalletService.shared.address else { return }
+            ProfileStore.shared.save(name: name, for: address)
+            self?.profileNameLabel.text = name
+        })
+        present(alert, animated: true)
+    }
+
+    private func confirmRemoval() {
+        let alert = UIAlertController(title: "Remove this wallet?", message: "Without your recovery phrase or private key you can't get it back.", preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: "Cancel", style: .cancel))
+        alert.addAction(UIAlertAction(title: "Remove", style: .destructive) { [weak self] _ in
+            do {
+                try WalletService.shared.removeWallet()
+                ProfileStore.shared.reset()
+                SceneDelegate.show(storyBoard.instantiateViewController(withIdentifier: "loginVC"), from: self?.view)
+            } catch {
+                self?.showMessage("Wallet not removed", error.localizedDescription)
+            }
+        })
+        present(alert, animated: true)
+    }
+
     func getPagerViewHeight() {
         if (DeviceHandler.isIpad()) {
             pagerViewHeightConstraint.constant = 500
@@ -145,7 +198,3 @@ class ProfileViewController: UIViewController {
         }
     }
 }
-
-
-
-

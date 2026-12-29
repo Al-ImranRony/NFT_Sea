@@ -7,11 +7,15 @@
 
 import UIKit
 import Pageboy
+import Pageboy
 import Tabman
 
 class PagerViewController: TabmanViewController{
     
-    var viewControllers = [AllNFTsViewController(), UIViewController(), UIViewController()]
+    private let pages: [(title: String, viewController: UIViewController)] = [
+        ("My NFTs", AllNFTsViewController(source: .owned)),
+        ("Latest mints", AllNFTsViewController(source: .latest)),
+    ]
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -43,11 +47,11 @@ class PagerViewController: TabmanViewController{
 extension PagerViewController: PageboyViewControllerDataSource, TMBarDataSource {
   
     func numberOfViewControllers(in pageboyViewController: PageboyViewController) -> Int {
-        return 3
+        return pages.count
     }
     
     func viewController(for pageboyViewController: PageboyViewController, at index: PageboyViewController.PageIndex) -> UIViewController? {
-        return viewControllers[index]
+        return pages[index].viewController
     }
     
     func defaultPage(for pageboyViewController: PageboyViewController) -> PageboyViewController.Page? {
@@ -55,20 +59,6 @@ extension PagerViewController: PageboyViewControllerDataSource, TMBarDataSource 
     }
     
     func barItem(for bar: TMBar, at index: Int) -> TMBarItemable {
-        switch index {
-        case 0:
-            let item = TMBarItem(title: "All NFTs")
-            return item
-        case 1:
-            let item = TMBarItem(title: "Collected")
-            return item
-        case 2:
-            let item = TMBarItem(title: "Created")
-            return item
-        default:
-            let title = "NFTs \(index)"
-            return TMBarItem(title: title)
-        }
+        return TMBarItem(title: pages[index].title)
     }
-    
 }

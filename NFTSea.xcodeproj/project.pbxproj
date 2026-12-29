@@ -3,646 +3,730 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2D05514C285AFED000B37BEC /* WalletConnectTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D05514A285AFED000B37BEC /* WalletConnectTableViewCell.swift */; };
-		2D05514D285AFED000B37BEC /* WalletConnectTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2D05514B285AFED000B37BEC /* WalletConnectTableViewCell.xib */; };
-		2D055154285B33AE00B37BEC /* SourceSansPro-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D055153285B33AE00B37BEC /* SourceSansPro-SemiBold.ttf */; };
-		2D055158285B34F500B37BEC /* DividOrTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D055156285B34F500B37BEC /* DividOrTableViewCell.swift */; };
-		2D055159285B34F500B37BEC /* DividOrTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2D055157285B34F500B37BEC /* DividOrTableViewCell.xib */; };
-		2D05515B285B427C00B37BEC /* Inter-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D05515A285B427C00B37BEC /* Inter-Bold.ttf */; };
-		2D05515D285B684E00B37BEC /* InputModalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D05515C285B684E00B37BEC /* InputModalViewController.swift */; };
-		2D1C2563284CD28F009F8ADB /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D1C2562284CD28F009F8ADB /* HomeViewController.swift */; };
-		2D2C3B43284F5D7400F16CF5 /* TrendingTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2C3B41284F5D7400F16CF5 /* TrendingTableViewCell.swift */; };
-		2D2C3B44284F5D7400F16CF5 /* TrendingTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2D2C3B42284F5D7400F16CF5 /* TrendingTableViewCell.xib */; };
-		2D2C3B48284F5DBE00F16CF5 /* TrendingCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2C3B46284F5DBE00F16CF5 /* TrendingCollectionViewCell.swift */; };
-		2D2C3B49284F5DBE00F16CF5 /* TrendingCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2D2C3B47284F5DBE00F16CF5 /* TrendingCollectionViewCell.xib */; };
-		2D2C3B4D284F5DF700F16CF5 /* NewItemCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2C3B4B284F5DF700F16CF5 /* NewItemCollectionViewCell.swift */; };
-		2D2C3B4E284F5DF700F16CF5 /* NewItemCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2D2C3B4C284F5DF700F16CF5 /* NewItemCollectionViewCell.xib */; };
-		2D2C3B51284F5E1800F16CF5 /* NewItemTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2C3B4F284F5E1800F16CF5 /* NewItemTableViewCell.swift */; };
-		2D2C3B52284F5E1800F16CF5 /* NewItemTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2D2C3B50284F5E1800F16CF5 /* NewItemTableViewCell.xib */; };
-		2D2C3B54284F928B00F16CF5 /* SourceSansPro-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D2C3B53284F928B00F16CF5 /* SourceSansPro-Bold.ttf */; };
-		2D2E4A65285EF2200093CE15 /* Inter-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D2E4A64285EF2200093CE15 /* Inter-SemiBold.ttf */; };
-		2D2E4A6C285F41160093CE15 /* WalletInit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2E4A6B285F41160093CE15 /* WalletInit.swift */; };
-		2D2E4A6E285F4F9B0093CE15 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2D2E4A6D285F4F9B0093CE15 /* GoogleService-Info.plist */; };
-		2D2E4A71285F5E560093CE15 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2E4A70285F5E560093CE15 /* ProfileViewController.swift */; };
-		2D3F5552286B3EBF00AEC010 /* HotCollectionsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D3F5551286B3EBE00AEC010 /* HotCollectionsModel.swift */; };
-		2D4AFE992861A5DD00AE432B /* ProfilePagerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D4AFE982861A5DD00AE432B /* ProfilePagerViewController.swift */; };
-		2D698BCE2858633300F1F72E /* DeviceHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D698BCC2858633300F1F72E /* DeviceHandler.swift */; };
-		2D698BCF2858633300F1F72E /* DeviceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D698BCD2858633300F1F72E /* DeviceModel.swift */; };
-		2D698BD22858B85C00F1F72E /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D698BD12858B85C00F1F72E /* LoginViewController.swift */; };
-		2D698BD62858B9FA00F1F72E /* WalletModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D698BD52858B9FA00F1F72E /* WalletModel.swift */; };
-		2D8EA1D82869D71D008FD477 /* API_Handler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D8EA1D72869D71D008FD477 /* API_Handler.swift */; };
-		2D972C18284CA60C00982455 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D972C17284CA60C00982455 /* AppDelegate.swift */; };
-		2D972C1F284CA60C00982455 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2D972C1D284CA60C00982455 /* Main.storyboard */; };
-		2D972C21284CA60D00982455 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2D972C20284CA60D00982455 /* Assets.xcassets */; };
-		2D972C24284CA60D00982455 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2D972C22284CA60D00982455 /* LaunchScreen.storyboard */; };
-		2D972C2E284CB60A00982455 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D972C2D284CB60A00982455 /* SplashViewController.swift */; };
-		2D972C37284CC0B800982455 /* splashVideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 2D972C34284CC08200982455 /* splashVideo.mp4 */; };
-		2DAF3193284DD89000FE8C81 /* SourceSansPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2DAF3192284DD87000FE8C81 /* SourceSansPro-Regular.ttf */; };
-		2DAF31A0284E3A4F00FE8C81 /* AssetTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DAF319E284E3A4F00FE8C81 /* AssetTableViewCell.swift */; };
-		2DAF31A1284E3A4F00FE8C81 /* AssetTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2DAF319F284E3A4F00FE8C81 /* AssetTableViewCell.xib */; };
-		2DAF31A4284E3A7F00FE8C81 /* AssetCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DAF31A2284E3A7F00FE8C81 /* AssetCollectionViewCell.swift */; };
-		2DAF31A5284E3A7F00FE8C81 /* AssetCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2DAF31A3284E3A7F00FE8C81 /* AssetCollectionViewCell.xib */; };
-		2DBBD7C32862E87700971A48 /* AllNFTsCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBBD7C12862E87700971A48 /* AllNFTsCollectionViewCell.swift */; };
-		2DBBD7C42862E87700971A48 /* AllNFTsCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2DBBD7C22862E87700971A48 /* AllNFTsCollectionViewCell.xib */; };
-		2DBBD7C72862EA9F00971A48 /* ImportedNFTModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBBD7C62862EA9F00971A48 /* ImportedNFTModel.swift */; };
-		2DBBD7CA2862FE2600971A48 /* AllNFTsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBBD7C82862FE2600971A48 /* AllNFTsViewController.swift */; };
-		2DBBD7CB2862FE2600971A48 /* AllNFTsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2DBBD7C92862FE2600971A48 /* AllNFTsViewController.xib */; };
-		2DE585592850BA04009147D8 /* HomeTabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE585582850BA04009147D8 /* HomeTabBarViewController.swift */; };
-		2DE5855B2850C186009147D8 /* CreateTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE5855A2850C186009147D8 /* CreateTabBar.swift */; };
-		2DE5855D2850C5F1009147D8 /* MYNFTsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE5855C2850C5F1009147D8 /* MYNFTsViewController.swift */; };
-		2DE5855F2850C836009147D8 /* ThirdTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE5855E2850C836009147D8 /* ThirdTab.swift */; };
-		2DE585632850CB34009147D8 /* CreateNFTViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE585622850CB34009147D8 /* CreateNFTViewController.swift */; };
-		2DE585652850CF5F009147D8 /* HomePageTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE585642850CF5F009147D8 /* HomePageTabBar.swift */; };
-		2DE97EB028647C4B00C15BBC /* TokenModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE97EAF28647C4B00C15BBC /* TokenModel.swift */; };
-		2DF6B04A2859D5F4002F48A6 /* ConnectWalletViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF6B0492859D5F4002F48A6 /* ConnectWalletViewController.swift */; };
-		D991A01F5F568E07A80E394F /* Pods_NFTSea.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33EA69C1AF192D997D127281 /* Pods_NFTSea.framework */; };
+		00C28E46C891D5EFD6AB9915 /* AssetTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F9C254E99F471D46BCE3F21 /* AssetTableViewCell.swift */; };
+		02B78F644942E8D8954B45E6 /* ChainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FCF8FF2C28D4F9E7DEDE530 /* ChainTests.swift */; };
+		03ECF957B18A5D0841ACE41F /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE71C3739AACCD59A51375B7 /* HomeViewController.swift */; };
+		069C394472949382E175E213 /* InputModalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0927E6CE6B4F8B6D7722AFBA /* InputModalViewController.swift */; };
+		07A6ACCBC76FE42599F0E672 /* ChainConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E5F5BE86459E821F1C2D4D /* ChainConfig.swift */; };
+		1342EFD29B015908D0C9CBB9 /* RecoveryPhraseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F79678CEB2647C4D5010149 /* RecoveryPhraseViewController.swift */; };
+		15F85A5BE7D364DA0DE2125B /* Tabman in Frameworks */ = {isa = PBXBuildFile; productRef = 2D75A501678DCD10C41AA1F2 /* Tabman */; };
+		170746668E151D29E8279C0A /* DividOrTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D3FADA9A83F0A7DE128719B /* DividOrTableViewCell.swift */; };
+		17C23C5DBECD3E8474CACF84 /* TrendingCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C078B8B904D17AD7EEFCA5A4 /* TrendingCollectionViewCell.swift */; };
+		180E9FE6FBE7849E40EF0770 /* SourceSansPro-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6D17DBFFDCC15B3AC30CF862 /* SourceSansPro-SemiBold.ttf */; };
+		1ED4A006EAF8A52C28A148D6 /* TrendingCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = FA79A5E36B8C55010D30E572 /* TrendingCollectionViewCell.xib */; };
+		1F4225C516D01E6ED74166A5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 210182BF0CD9CBF70DE2C491 /* Main.storyboard */; };
+		2C594622F516F730D19DBF87 /* AllNFTsCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = A56691CF61CF92EEC946E124 /* AllNFTsCollectionViewCell.xib */; };
+		2E194A97792B37710A6F95C9 /* AssetCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88B59C940081D38725D2CA7F /* AssetCollectionViewCell.swift */; };
+		2FE7C51579181B61A653BBCA /* AllNFTsCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 014F706664EA4E91D6DE7B31 /* AllNFTsCollectionViewCell.swift */; };
+		34EFAB7A63CFE4DCB0C478F1 /* WalletServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C070E0F88F957FEC9DF3EC /* WalletServiceTests.swift */; };
+		34F13A271BE1983B124AEFD5 /* WalletConnectTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0E1A851F3B47B98E44FD27F3 /* WalletConnectTableViewCell.xib */; };
+		37DB46E3A1A9BFEFBB9B4555 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3F806B5B5F7C0A890CBA982C /* LaunchScreen.storyboard */; };
+		3B66F502F624F81261ABB984 /* HomeTabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ABE32185A9D8AB296C6138B /* HomeTabBarViewController.swift */; };
+		46E7CE521471BD27AD079523 /* CreateTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C576C85B88A5A6529CBFBF4 /* CreateTabBar.swift */; };
+		4E3AAEAFF5DD61D5026FC4C4 /* splashVideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 80C31275346DA08F962AD75B /* splashVideo.mp4 */; };
+		550DEF6D60F692FC09D91EE0 /* DeviceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09AEE88B5DA33AC744174FD /* DeviceModel.swift */; };
+		55330814287497CADD7C3A25 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E55BEA1F0AD6CAA144E866 /* SplashViewController.swift */; };
+		5FB097B77E69DB3A0AB89A21 /* ProfilePagerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61E80C5F363714F0A4DA7A0E /* ProfilePagerViewController.swift */; };
+		60D677A0227659A84F659B91 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46A0CA9C7ACB809E5830E98F /* Theme.swift */; };
+		627F99BE5B9D49C82E4669BE /* NFTSeaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650F663BC5A711D9F950B324 /* NFTSeaUITests.swift */; };
+		6A7C4A4FBB1D53D6B9841256 /* TrendingTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365E2B03E77DAD7B7836542B /* TrendingTableViewCell.swift */; };
+		6C871CFC05A2819046ED5579 /* WalletService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A603734F17FEB5B706D1AB46 /* WalletService.swift */; };
+		7074DB88FABEA6BAA518ABAE /* TrendingTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = C9BF742E0111A9E6F2AB5166 /* TrendingTableViewCell.xib */; };
+		74AD92C911F98491AE0BE17E /* DeviceHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 105A4241B3912F6E5C5B88BD /* DeviceHandler.swift */; };
+		75F2F90670BD5A25BFF7B4C5 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C743C278930AC03222230A0 /* ProfileStore.swift */; };
+		7DAC31846849EFDCF7179F05 /* CreateNFTViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6870B37BA5E0FBFD407257 /* CreateNFTViewController.swift */; };
+		833B1054B89A1D2723639290 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4E59427B3112EAFC7DCC53 /* ProfileViewController.swift */; };
+		8840004F5A917A798CFBA6A7 /* NewItemTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9BFEACA5A281818D758CF6 /* NewItemTableViewCell.swift */; };
+		899C2FF74F2FC548208A77EA /* AssetTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 01F155F564AD36C2B1F6E170 /* AssetTableViewCell.xib */; };
+		8EC1171DD64098618D7FD56F /* HomePageTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2EE27D217EAE4EA083D5848 /* HomePageTabBar.swift */; };
+		927F44A6442CD62907FE05D0 /* AllNFTsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 3D98B6CC40B3507F9F4E8D27 /* AllNFTsViewController.xib */; };
+		9C0D452E4B81A10E11C32A07 /* UserPresence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4ABF63FC6B80AD26999E869 /* UserPresence.swift */; };
+		9D4681F4130C5E02B67A75FE /* NewItemTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1087B1DD5C6B44598F125C44 /* NewItemTableViewCell.xib */; };
+		A297C083B6256A4221F85BDE /* SecureStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DB428F2B278E69254361D4C /* SecureStore.swift */; };
+		A92F03EFB95999A7046BCCC8 /* web3swift in Frameworks */ = {isa = PBXBuildFile; productRef = E2BE7D0F4811EE7203087C34 /* web3swift */; };
+		A979C1353529F6378F5EDE3E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32A8D6F44D732E3D98BCEEF /* AppDelegate.swift */; };
+		AEA418CDE066640A547B9C46 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D9518344314035424BB19D74 /* Assets.xcassets */; };
+		B10723C5481F902CDBB01318 /* NewItemCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 434ADC6FCB9C3B52DC63B015 /* NewItemCollectionViewCell.xib */; };
+		B65103A503237D26F7E0BCD3 /* EthereumRPC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFB47ECC66E091566C593915 /* EthereumRPC.swift */; };
+		B6BE447BA4F31C53A7BED6E1 /* NFT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B03F27737B90A7B7521ED19 /* NFT.swift */; };
+		B86D6FCC5FB971A7A650836F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E1C219896218827862C830FD /* GoogleService-Info.plist */; };
+		BB148C95FE7B67C93DA4C066 /* DividOrTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 61C9A86D04283F5E8F64C97A /* DividOrTableViewCell.xib */; };
+		BBB8F8D3072CF065DEC424E6 /* SourceSansPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F6DE13BE3AA135FCEB3CD8FC /* SourceSansPro-Regular.ttf */; };
+		BE510B2566EF7E973BC97915 /* Inter-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8CACE8D7268C740789C8783 /* Inter-SemiBold.ttf */; };
+		C88D18B690D6C980AFA407FF /* WalletConnectTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3193B1F689684A891065B57B /* WalletConnectTableViewCell.swift */; };
+		D9EF2FC4EFD9D554436AAEAB /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3EB334A1BF908D606C9A3B3 /* LoginViewController.swift */; };
+		DCF05C309D4FFFD1E2CCBC27 /* NFTSeaContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D421587ADF09ACF6787B6A7 /* NFTSeaContract.swift */; };
+		E118DDF7789F57BC876CF354 /* SourceSansPro-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 73CEB02BF928E75BB1EF36F4 /* SourceSansPro-Bold.ttf */; };
+		EF32707A879B4681A0A9FCEA /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 7F046085A16591628F78AF20 /* FirebaseFirestore */; };
+		F53441DF7C3EFABEE541D833 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5323354BE6D73555F10CAD04 /* SceneDelegate.swift */; };
+		F5B03C8AE012A5EC49B13978 /* AssetCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 6BC500EBCDC0FE0A40375645 /* AssetCollectionViewCell.xib */; };
+		F620BD81E6216688AB581466 /* ConnectWalletViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E138D4C40F18970C31F9C9 /* ConnectWalletViewController.swift */; };
+		FA1A705DF4812E20F6FF5C8E /* Inter-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8B490C2B76699D62C8A5BC0 /* Inter-Bold.ttf */; };
+		FC58EF90123EAF3BFC8BFD73 /* NewItemCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F386836B4CA0C48201213B /* NewItemCollectionViewCell.swift */; };
+		FD4B8E634B79CC410FAE8C4F /* AllNFTsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66189B25F1342BFCA8331A79 /* AllNFTsViewController.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		D7E095F269C91F7749C6D3C9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B0B70524A048F690A6C5129 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31264A92602B8F0817B656ED;
+			remoteInfo = NFTSea;
+		};
+		DA9D863346BF42C9F73BFB8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B0B70524A048F690A6C5129 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31264A92602B8F0817B656ED;
+			remoteInfo = NFTSea;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		2D05514A285AFED000B37BEC /* WalletConnectTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletConnectTableViewCell.swift; sourceTree = "<group>"; };
-		2D05514B285AFED000B37BEC /* WalletConnectTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = WalletConnectTableViewCell.xib; sourceTree = "<group>"; };
-		2D055153285B33AE00B37BEC /* SourceSansPro-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SourceSansPro-SemiBold.ttf"; sourceTree = "<group>"; };
-		2D055156285B34F500B37BEC /* DividOrTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DividOrTableViewCell.swift; sourceTree = "<group>"; };
-		2D055157285B34F500B37BEC /* DividOrTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DividOrTableViewCell.xib; sourceTree = "<group>"; };
-		2D05515A285B427C00B37BEC /* Inter-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Bold.ttf"; sourceTree = "<group>"; };
-		2D05515C285B684E00B37BEC /* InputModalViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputModalViewController.swift; sourceTree = "<group>"; };
-		2D1C2562284CD28F009F8ADB /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
-		2D2C3B41284F5D7400F16CF5 /* TrendingTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingTableViewCell.swift; sourceTree = "<group>"; };
-		2D2C3B42284F5D7400F16CF5 /* TrendingTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingTableViewCell.xib; sourceTree = "<group>"; };
-		2D2C3B46284F5DBE00F16CF5 /* TrendingCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingCollectionViewCell.swift; sourceTree = "<group>"; };
-		2D2C3B47284F5DBE00F16CF5 /* TrendingCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingCollectionViewCell.xib; sourceTree = "<group>"; };
-		2D2C3B4B284F5DF700F16CF5 /* NewItemCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewItemCollectionViewCell.swift; sourceTree = "<group>"; };
-		2D2C3B4C284F5DF700F16CF5 /* NewItemCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NewItemCollectionViewCell.xib; sourceTree = "<group>"; };
-		2D2C3B4F284F5E1800F16CF5 /* NewItemTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewItemTableViewCell.swift; sourceTree = "<group>"; };
-		2D2C3B50284F5E1800F16CF5 /* NewItemTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NewItemTableViewCell.xib; sourceTree = "<group>"; };
-		2D2C3B53284F928B00F16CF5 /* SourceSansPro-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SourceSansPro-Bold.ttf"; sourceTree = "<group>"; };
-		2D2E4A64285EF2200093CE15 /* Inter-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-SemiBold.ttf"; sourceTree = "<group>"; };
-		2D2E4A6B285F41160093CE15 /* WalletInit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletInit.swift; sourceTree = "<group>"; };
-		2D2E4A6D285F4F9B0093CE15 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		2D2E4A70285F5E560093CE15 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
-		2D3F5551286B3EBE00AEC010 /* HotCollectionsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotCollectionsModel.swift; sourceTree = "<group>"; };
-		2D4AFE982861A5DD00AE432B /* ProfilePagerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePagerViewController.swift; sourceTree = "<group>"; };
-		2D698BCC2858633300F1F72E /* DeviceHandler.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DeviceHandler.swift; sourceTree = "<group>"; };
-		2D698BCD2858633300F1F72E /* DeviceModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DeviceModel.swift; sourceTree = "<group>"; };
-		2D698BD12858B85C00F1F72E /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
-		2D698BD52858B9FA00F1F72E /* WalletModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletModel.swift; sourceTree = "<group>"; };
-		2D8EA1D72869D71D008FD477 /* API_Handler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API_Handler.swift; sourceTree = "<group>"; };
-		2D972C14284CA60C00982455 /* NFTSea.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NFTSea.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2D972C17284CA60C00982455 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		2D972C1E284CA60C00982455 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		2D972C20284CA60D00982455 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		2D972C23284CA60D00982455 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		2D972C25284CA60D00982455 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		2D972C2D284CB60A00982455 /* SplashViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
-		2D972C34284CC08200982455 /* splashVideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = splashVideo.mp4; sourceTree = "<group>"; };
-		2DAF3192284DD87000FE8C81 /* SourceSansPro-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SourceSansPro-Regular.ttf"; sourceTree = "<group>"; };
-		2DAF319E284E3A4F00FE8C81 /* AssetTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetTableViewCell.swift; sourceTree = "<group>"; };
-		2DAF319F284E3A4F00FE8C81 /* AssetTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AssetTableViewCell.xib; sourceTree = "<group>"; };
-		2DAF31A2284E3A7F00FE8C81 /* AssetCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetCollectionViewCell.swift; sourceTree = "<group>"; };
-		2DAF31A3284E3A7F00FE8C81 /* AssetCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AssetCollectionViewCell.xib; sourceTree = "<group>"; };
-		2DBBD7C12862E87700971A48 /* AllNFTsCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllNFTsCollectionViewCell.swift; sourceTree = "<group>"; };
-		2DBBD7C22862E87700971A48 /* AllNFTsCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AllNFTsCollectionViewCell.xib; sourceTree = "<group>"; };
-		2DBBD7C62862EA9F00971A48 /* ImportedNFTModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportedNFTModel.swift; sourceTree = "<group>"; };
-		2DBBD7C82862FE2600971A48 /* AllNFTsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllNFTsViewController.swift; sourceTree = "<group>"; };
-		2DBBD7C92862FE2600971A48 /* AllNFTsViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AllNFTsViewController.xib; sourceTree = "<group>"; };
-		2DE585582850BA04009147D8 /* HomeTabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTabBarViewController.swift; sourceTree = "<group>"; };
-		2DE5855A2850C186009147D8 /* CreateTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateTabBar.swift; sourceTree = "<group>"; };
-		2DE5855C2850C5F1009147D8 /* MYNFTsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MYNFTsViewController.swift; sourceTree = "<group>"; };
-		2DE5855E2850C836009147D8 /* ThirdTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThirdTab.swift; sourceTree = "<group>"; };
-		2DE585622850CB34009147D8 /* CreateNFTViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateNFTViewController.swift; sourceTree = "<group>"; };
-		2DE585642850CF5F009147D8 /* HomePageTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageTabBar.swift; sourceTree = "<group>"; };
-		2DE97EAF28647C4B00C15BBC /* TokenModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenModel.swift; sourceTree = "<group>"; };
-		2DF6B0492859D5F4002F48A6 /* ConnectWalletViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectWalletViewController.swift; sourceTree = "<group>"; };
-		33EA69C1AF192D997D127281 /* Pods_NFTSea.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NFTSea.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		8B6A5267768D7089668558B2 /* Pods-NFTSea.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NFTSea.release.xcconfig"; path = "Target Support Files/Pods-NFTSea/Pods-NFTSea.release.xcconfig"; sourceTree = "<group>"; };
-		C4468C422861D37D582FD197 /* Pods-NFTSea.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NFTSea.debug.xcconfig"; path = "Target Support Files/Pods-NFTSea/Pods-NFTSea.debug.xcconfig"; sourceTree = "<group>"; };
+		014F706664EA4E91D6DE7B31 /* AllNFTsCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllNFTsCollectionViewCell.swift; sourceTree = "<group>"; };
+		01F155F564AD36C2B1F6E170 /* AssetTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AssetTableViewCell.xib; sourceTree = "<group>"; };
+		0927E6CE6B4F8B6D7722AFBA /* InputModalViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputModalViewController.swift; sourceTree = "<group>"; };
+		0E1A851F3B47B98E44FD27F3 /* WalletConnectTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = WalletConnectTableViewCell.xib; sourceTree = "<group>"; };
+		0F9C254E99F471D46BCE3F21 /* AssetTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetTableViewCell.swift; sourceTree = "<group>"; };
+		105A4241B3912F6E5C5B88BD /* DeviceHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceHandler.swift; sourceTree = "<group>"; };
+		1087B1DD5C6B44598F125C44 /* NewItemTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NewItemTableViewCell.xib; sourceTree = "<group>"; };
+		1121D17E88A49572DD1DA363 /* NFTSeaUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NFTSeaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		17E5F5BE86459E821F1C2D4D /* ChainConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChainConfig.swift; sourceTree = "<group>"; };
+		1F79678CEB2647C4D5010149 /* RecoveryPhraseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryPhraseViewController.swift; sourceTree = "<group>"; };
+		3193B1F689684A891065B57B /* WalletConnectTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletConnectTableViewCell.swift; sourceTree = "<group>"; };
+		365E2B03E77DAD7B7836542B /* TrendingTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingTableViewCell.swift; sourceTree = "<group>"; };
+		37F386836B4CA0C48201213B /* NewItemCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewItemCollectionViewCell.swift; sourceTree = "<group>"; };
+		3B4E59427B3112EAFC7DCC53 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		3C576C85B88A5A6529CBFBF4 /* CreateTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateTabBar.swift; sourceTree = "<group>"; };
+		3D421587ADF09ACF6787B6A7 /* NFTSeaContract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFTSeaContract.swift; sourceTree = "<group>"; };
+		3D98B6CC40B3507F9F4E8D27 /* AllNFTsViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AllNFTsViewController.xib; sourceTree = "<group>"; };
+		3DB428F2B278E69254361D4C /* SecureStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureStore.swift; sourceTree = "<group>"; };
+		434ADC6FCB9C3B52DC63B015 /* NewItemCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NewItemCollectionViewCell.xib; sourceTree = "<group>"; };
+		46A0CA9C7ACB809E5830E98F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		5323354BE6D73555F10CAD04 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		61C9A86D04283F5E8F64C97A /* DividOrTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DividOrTableViewCell.xib; sourceTree = "<group>"; };
+		61E80C5F363714F0A4DA7A0E /* ProfilePagerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePagerViewController.swift; sourceTree = "<group>"; };
+		650F663BC5A711D9F950B324 /* NFTSeaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFTSeaUITests.swift; sourceTree = "<group>"; };
+		66189B25F1342BFCA8331A79 /* AllNFTsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllNFTsViewController.swift; sourceTree = "<group>"; };
+		6ABE32185A9D8AB296C6138B /* HomeTabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTabBarViewController.swift; sourceTree = "<group>"; };
+		6BC500EBCDC0FE0A40375645 /* AssetCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AssetCollectionViewCell.xib; sourceTree = "<group>"; };
+		6D17DBFFDCC15B3AC30CF862 /* SourceSansPro-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SourceSansPro-SemiBold.ttf"; sourceTree = "<group>"; };
+		6D3FADA9A83F0A7DE128719B /* DividOrTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DividOrTableViewCell.swift; sourceTree = "<group>"; };
+		71E138D4C40F18970C31F9C9 /* ConnectWalletViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectWalletViewController.swift; sourceTree = "<group>"; };
+		73CEB02BF928E75BB1EF36F4 /* SourceSansPro-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SourceSansPro-Bold.ttf"; sourceTree = "<group>"; };
+		78F580A9C7F335E7D4C46FFC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7A6870B37BA5E0FBFD407257 /* CreateNFTViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateNFTViewController.swift; sourceTree = "<group>"; };
+		7B03F27737B90A7B7521ED19 /* NFT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFT.swift; sourceTree = "<group>"; };
+		7FCF8FF2C28D4F9E7DEDE530 /* ChainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChainTests.swift; sourceTree = "<group>"; };
+		80C31275346DA08F962AD75B /* splashVideo.mp4 */ = {isa = PBXFileReference; path = splashVideo.mp4; sourceTree = "<group>"; };
+		88B59C940081D38725D2CA7F /* AssetCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetCollectionViewCell.swift; sourceTree = "<group>"; };
+		9C743C278930AC03222230A0 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		A4E55BEA1F0AD6CAA144E866 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		A4E8061AA321BC7A084CF912 /* NFTSeaTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NFTSeaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A56691CF61CF92EEC946E124 /* AllNFTsCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AllNFTsCollectionViewCell.xib; sourceTree = "<group>"; };
+		A603734F17FEB5B706D1AB46 /* WalletService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletService.swift; sourceTree = "<group>"; };
+		B3EB334A1BF908D606C9A3B3 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		B8B490C2B76699D62C8A5BC0 /* Inter-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Bold.ttf"; sourceTree = "<group>"; };
+		B9C070E0F88F957FEC9DF3EC /* WalletServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletServiceTests.swift; sourceTree = "<group>"; };
+		BE7A90B471C3F38C0ABD482C /* NFTSea.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NFTSea.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C078B8B904D17AD7EEFCA5A4 /* TrendingCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingCollectionViewCell.swift; sourceTree = "<group>"; };
+		C2EE27D217EAE4EA083D5848 /* HomePageTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageTabBar.swift; sourceTree = "<group>"; };
+		C9BF742E0111A9E6F2AB5166 /* TrendingTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingTableViewCell.xib; sourceTree = "<group>"; };
+		D09AEE88B5DA33AC744174FD /* DeviceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceModel.swift; sourceTree = "<group>"; };
+		D17955801E22D2A059D1CF5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D19A6E3789263DE937C608B3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D4ABF63FC6B80AD26999E869 /* UserPresence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPresence.swift; sourceTree = "<group>"; };
+		D9518344314035424BB19D74 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E1C219896218827862C830FD /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		EA9BFEACA5A281818D758CF6 /* NewItemTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewItemTableViewCell.swift; sourceTree = "<group>"; };
+		EE71C3739AACCD59A51375B7 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		F32A8D6F44D732E3D98BCEEF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F6DE13BE3AA135FCEB3CD8FC /* SourceSansPro-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SourceSansPro-Regular.ttf"; sourceTree = "<group>"; };
+		F8CACE8D7268C740789C8783 /* Inter-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-SemiBold.ttf"; sourceTree = "<group>"; };
+		FA79A5E36B8C55010D30E572 /* TrendingCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingCollectionViewCell.xib; sourceTree = "<group>"; };
+		FFB47ECC66E091566C593915 /* EthereumRPC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EthereumRPC.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		2D972C11284CA60C00982455 /* Frameworks */ = {
+		A4229370BDDBB866083F99E9 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D991A01F5F568E07A80E394F /* Pods_NFTSea.framework in Frameworks */,
+				A92F03EFB95999A7046BCCC8 /* web3swift in Frameworks */,
+				15F85A5BE7D364DA0DE2125B /* Tabman in Frameworks */,
+				EF32707A879B4681A0A9FCEA /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1996E3C83B9A2165BE2FD2FB /* Pods */ = {
+		0E8B07A9A2BD01C772F1D2A1 /* Splash */ = {
 			isa = PBXGroup;
 			children = (
-				C4468C422861D37D582FD197 /* Pods-NFTSea.debug.xcconfig */,
-				8B6A5267768D7089668558B2 /* Pods-NFTSea.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		2709ECD8AE1FA6A88695214B /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				33EA69C1AF192D997D127281 /* Pods_NFTSea.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		2D055149285AFAF800B37BEC /* CWTableViewCells */ = {
-			isa = PBXGroup;
-			children = (
-				2D05514A285AFED000B37BEC /* WalletConnectTableViewCell.swift */,
-				2D05514B285AFED000B37BEC /* WalletConnectTableViewCell.xib */,
-			);
-			path = CWTableViewCells;
-			sourceTree = "<group>";
-		};
-		2D055155285B349F00B37BEC /* DividerTableViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				2D055156285B34F500B37BEC /* DividOrTableViewCell.swift */,
-				2D055157285B34F500B37BEC /* DividOrTableViewCell.xib */,
-			);
-			path = DividerTableViewCell;
-			sourceTree = "<group>";
-		};
-		2D1C255F284CD106009F8ADB /* HomePage */ = {
-			isa = PBXGroup;
-			children = (
-				2DE585572850B1B5009147D8 /* TabBar */,
-				2DAF3194284E37F600FE8C81 /* TableViewCells */,
-				2D1C2562284CD28F009F8ADB /* HomeViewController.swift */,
-			);
-			path = HomePage;
-			sourceTree = "<group>";
-		};
-		2D2C3B3E284F5B4700F16CF5 /* AssetsCell */ = {
-			isa = PBXGroup;
-			children = (
-				2DAF319E284E3A4F00FE8C81 /* AssetTableViewCell.swift */,
-				2DAF319F284E3A4F00FE8C81 /* AssetTableViewCell.xib */,
-				2DAF3195284E38AE00FE8C81 /* CollectionViewCell */,
-			);
-			path = AssetsCell;
-			sourceTree = "<group>";
-		};
-		2D2C3B3F284F5B6300F16CF5 /* TrendingCollectionCell */ = {
-			isa = PBXGroup;
-			children = (
-				2D2C3B41284F5D7400F16CF5 /* TrendingTableViewCell.swift */,
-				2D2C3B42284F5D7400F16CF5 /* TrendingTableViewCell.xib */,
-				2D2C3B45284F5D7D00F16CF5 /* CollectionViewCell */,
-			);
-			path = TrendingCollectionCell;
-			sourceTree = "<group>";
-		};
-		2D2C3B40284F5C0000F16CF5 /* NewItemsCell */ = {
-			isa = PBXGroup;
-			children = (
-				2D2C3B4F284F5E1800F16CF5 /* NewItemTableViewCell.swift */,
-				2D2C3B50284F5E1800F16CF5 /* NewItemTableViewCell.xib */,
-				2D2C3B4A284F5DD300F16CF5 /* CollectionViewCell */,
-			);
-			path = NewItemsCell;
-			sourceTree = "<group>";
-		};
-		2D2C3B45284F5D7D00F16CF5 /* CollectionViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				2D2C3B46284F5DBE00F16CF5 /* TrendingCollectionViewCell.swift */,
-				2D2C3B47284F5DBE00F16CF5 /* TrendingCollectionViewCell.xib */,
-			);
-			path = CollectionViewCell;
-			sourceTree = "<group>";
-		};
-		2D2C3B4A284F5DD300F16CF5 /* CollectionViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				2D2C3B4B284F5DF700F16CF5 /* NewItemCollectionViewCell.swift */,
-				2D2C3B4C284F5DF700F16CF5 /* NewItemCollectionViewCell.xib */,
-			);
-			path = CollectionViewCell;
-			sourceTree = "<group>";
-		};
-		2D2E4A66285F370E0093CE15 /* Modules */ = {
-			isa = PBXGroup;
-			children = (
-				2D2E4A6A285F40A50093CE15 /* WalletInit */,
-				2D2E4A67285F37210093CE15 /* MultiDeviceHandler */,
-				2D8EA1D72869D71D008FD477 /* API_Handler.swift */,
-			);
-			path = Modules;
-			sourceTree = "<group>";
-		};
-		2D2E4A67285F37210093CE15 /* MultiDeviceHandler */ = {
-			isa = PBXGroup;
-			children = (
-				2D698BCC2858633300F1F72E /* DeviceHandler.swift */,
-				2D698BCD2858633300F1F72E /* DeviceModel.swift */,
-			);
-			path = MultiDeviceHandler;
-			sourceTree = "<group>";
-		};
-		2D2E4A6A285F40A50093CE15 /* WalletInit */ = {
-			isa = PBXGroup;
-			children = (
-				2D2E4A6B285F41160093CE15 /* WalletInit.swift */,
-			);
-			path = WalletInit;
-			sourceTree = "<group>";
-		};
-		2D2E4A6F285F5E330093CE15 /* ProfilePage */ = {
-			isa = PBXGroup;
-			children = (
-				2D4AFE9E2861D71100AE432B /* PagerView */,
-				2D2E4A70285F5E560093CE15 /* ProfileViewController.swift */,
-			);
-			path = ProfilePage;
-			sourceTree = "<group>";
-		};
-		2D4AFE9E2861D71100AE432B /* PagerView */ = {
-			isa = PBXGroup;
-			children = (
-				2DBBD7BB2862E7A400971A48 /* AllNFTsViewController */,
-				2D4AFE982861A5DD00AE432B /* ProfilePagerViewController.swift */,
-			);
-			path = PagerView;
-			sourceTree = "<group>";
-		};
-		2D698BD02858B7B200F1F72E /* LoginPage */ = {
-			isa = PBXGroup;
-			children = (
-				2DF6B0472859CD63002F48A6 /* ConnectWalletPage */,
-				2D698BD12858B85C00F1F72E /* LoginViewController.swift */,
-			);
-			path = LoginPage;
-			sourceTree = "<group>";
-		};
-		2D698BD32858B9C900F1F72E /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				2DBBD7C52862EA6300971A48 /* NFTModels */,
-				2D698BD42858B9DC00F1F72E /* WalletModels */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		2D698BD42858B9DC00F1F72E /* WalletModels */ = {
-			isa = PBXGroup;
-			children = (
-				2D698BD52858B9FA00F1F72E /* WalletModel.swift */,
-			);
-			path = WalletModels;
-			sourceTree = "<group>";
-		};
-		2D972C0B284CA60C00982455 = {
-			isa = PBXGroup;
-			children = (
-				2D972C16284CA60C00982455 /* NFTSea */,
-				2D972C15284CA60C00982455 /* Products */,
-				1996E3C83B9A2165BE2FD2FB /* Pods */,
-				2709ECD8AE1FA6A88695214B /* Frameworks */,
-			);
-			sourceTree = "<group>";
-		};
-		2D972C15284CA60C00982455 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				2D972C14284CA60C00982455 /* NFTSea.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		2D972C16284CA60C00982455 /* NFTSea */ = {
-			isa = PBXGroup;
-			children = (
-				2D2E4A66285F370E0093CE15 /* Modules */,
-				2D698BD32858B9C900F1F72E /* Models */,
-				2D972C2B284CB5EA00982455 /* Pages */,
-				2D972C35284CC09900982455 /* Utilities */,
-				2D972C1D284CA60C00982455 /* Main.storyboard */,
-				2D972C17284CA60C00982455 /* AppDelegate.swift */,
-				2DE5855C2850C5F1009147D8 /* MYNFTsViewController.swift */,
-				2DE585622850CB34009147D8 /* CreateNFTViewController.swift */,
-				2DE5855E2850C836009147D8 /* ThirdTab.swift */,
-				2D972C20284CA60D00982455 /* Assets.xcassets */,
-				2D972C22284CA60D00982455 /* LaunchScreen.storyboard */,
-				2D972C25284CA60D00982455 /* Info.plist */,
-				2D2E4A6D285F4F9B0093CE15 /* GoogleService-Info.plist */,
-			);
-			path = NFTSea;
-			sourceTree = "<group>";
-		};
-		2D972C2B284CB5EA00982455 /* Pages */ = {
-			isa = PBXGroup;
-			children = (
-				2D2E4A6F285F5E330093CE15 /* ProfilePage */,
-				2D698BD02858B7B200F1F72E /* LoginPage */,
-				2D1C255F284CD106009F8ADB /* HomePage */,
-				2D972C2C284CB5F500982455 /* Splash */,
-			);
-			path = Pages;
-			sourceTree = "<group>";
-		};
-		2D972C2C284CB5F500982455 /* Splash */ = {
-			isa = PBXGroup;
-			children = (
-				2D972C2D284CB60A00982455 /* SplashViewController.swift */,
+				A4E55BEA1F0AD6CAA144E866 /* SplashViewController.swift */,
 			);
 			path = Splash;
 			sourceTree = "<group>";
 		};
-		2D972C35284CC09900982455 /* Utilities */ = {
+		1BC933B36A0FB0C99CFB49BC /* HomePage */ = {
 			isa = PBXGroup;
 			children = (
-				2DAF3191284DD6CF00FE8C81 /* Fonts */,
-				2D972C36284CC0A500982455 /* Videos */,
+				67478A8D3F0FC0112A11D6C1 /* TabBar */,
+				E773B760FAA3E8DA151496AE /* TableViewCells */,
+				EE71C3739AACCD59A51375B7 /* HomeViewController.swift */,
 			);
-			path = Utilities;
+			path = HomePage;
 			sourceTree = "<group>";
 		};
-		2D972C36284CC0A500982455 /* Videos */ = {
+		1DCCD7D7EBB0AE26502A42E8 /* ConnectWalletPage */ = {
 			isa = PBXGroup;
 			children = (
-				2D972C34284CC08200982455 /* splashVideo.mp4 */,
-			);
-			path = Videos;
-			sourceTree = "<group>";
-		};
-		2DAF3191284DD6CF00FE8C81 /* Fonts */ = {
-			isa = PBXGroup;
-			children = (
-				2D05515A285B427C00B37BEC /* Inter-Bold.ttf */,
-				2D2E4A64285EF2200093CE15 /* Inter-SemiBold.ttf */,
-				2DAF3192284DD87000FE8C81 /* SourceSansPro-Regular.ttf */,
-				2D055153285B33AE00B37BEC /* SourceSansPro-SemiBold.ttf */,
-				2D2C3B53284F928B00F16CF5 /* SourceSansPro-Bold.ttf */,
-			);
-			path = Fonts;
-			sourceTree = "<group>";
-		};
-		2DAF3194284E37F600FE8C81 /* TableViewCells */ = {
-			isa = PBXGroup;
-			children = (
-				2D2C3B40284F5C0000F16CF5 /* NewItemsCell */,
-				2D2C3B3F284F5B6300F16CF5 /* TrendingCollectionCell */,
-				2D2C3B3E284F5B4700F16CF5 /* AssetsCell */,
-			);
-			path = TableViewCells;
-			sourceTree = "<group>";
-		};
-		2DAF3195284E38AE00FE8C81 /* CollectionViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				2DAF31A2284E3A7F00FE8C81 /* AssetCollectionViewCell.swift */,
-				2DAF31A3284E3A7F00FE8C81 /* AssetCollectionViewCell.xib */,
-			);
-			path = CollectionViewCell;
-			sourceTree = "<group>";
-		};
-		2DBBD7BB2862E7A400971A48 /* AllNFTsViewController */ = {
-			isa = PBXGroup;
-			children = (
-				2DBBD7C82862FE2600971A48 /* AllNFTsViewController.swift */,
-				2DBBD7C92862FE2600971A48 /* AllNFTsViewController.xib */,
-				2DBBD7C02862E83C00971A48 /* AllNFTsCollectionViewCell */,
-			);
-			path = AllNFTsViewController;
-			sourceTree = "<group>";
-		};
-		2DBBD7C02862E83C00971A48 /* AllNFTsCollectionViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				2DBBD7C12862E87700971A48 /* AllNFTsCollectionViewCell.swift */,
-				2DBBD7C22862E87700971A48 /* AllNFTsCollectionViewCell.xib */,
-			);
-			path = AllNFTsCollectionViewCell;
-			sourceTree = "<group>";
-		};
-		2DBBD7C52862EA6300971A48 /* NFTModels */ = {
-			isa = PBXGroup;
-			children = (
-				2DBBD7C62862EA9F00971A48 /* ImportedNFTModel.swift */,
-				2DE97EAF28647C4B00C15BBC /* TokenModel.swift */,
-				2D3F5551286B3EBE00AEC010 /* HotCollectionsModel.swift */,
-			);
-			path = NFTModels;
-			sourceTree = "<group>";
-		};
-		2DE585572850B1B5009147D8 /* TabBar */ = {
-			isa = PBXGroup;
-			children = (
-				2DE585582850BA04009147D8 /* HomeTabBarViewController.swift */,
-				2DE5855A2850C186009147D8 /* CreateTabBar.swift */,
-				2DE585642850CF5F009147D8 /* HomePageTabBar.swift */,
-			);
-			path = TabBar;
-			sourceTree = "<group>";
-		};
-		2DF6B0472859CD63002F48A6 /* ConnectWalletPage */ = {
-			isa = PBXGroup;
-			children = (
-				2DF6B0492859D5F4002F48A6 /* ConnectWalletViewController.swift */,
-				2DF6B0482859CD90002F48A6 /* TableViewCells */,
-				2D05515C285B684E00B37BEC /* InputModalViewController.swift */,
+				3E43301916946154B5106F3A /* TableViewCells */,
+				71E138D4C40F18970C31F9C9 /* ConnectWalletViewController.swift */,
+				0927E6CE6B4F8B6D7722AFBA /* InputModalViewController.swift */,
 			);
 			path = ConnectWalletPage;
 			sourceTree = "<group>";
 		};
-		2DF6B0482859CD90002F48A6 /* TableViewCells */ = {
+		1FFD93C941277E363D2DF6BF /* Fonts */ = {
 			isa = PBXGroup;
 			children = (
-				2D055149285AFAF800B37BEC /* CWTableViewCells */,
-				2D055155285B349F00B37BEC /* DividerTableViewCell */,
+				B8B490C2B76699D62C8A5BC0 /* Inter-Bold.ttf */,
+				F8CACE8D7268C740789C8783 /* Inter-SemiBold.ttf */,
+				73CEB02BF928E75BB1EF36F4 /* SourceSansPro-Bold.ttf */,
+				F6DE13BE3AA135FCEB3CD8FC /* SourceSansPro-Regular.ttf */,
+				6D17DBFFDCC15B3AC30CF862 /* SourceSansPro-SemiBold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		2C899375EB49F95AE54395A8 /* CollectionViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				88B59C940081D38725D2CA7F /* AssetCollectionViewCell.swift */,
+				6BC500EBCDC0FE0A40375645 /* AssetCollectionViewCell.xib */,
+			);
+			path = CollectionViewCell;
+			sourceTree = "<group>";
+		};
+		2E21F7154B79D050E19194A9 = {
+			isa = PBXGroup;
+			children = (
+				505E0FAEDD950B95C3E4F1DE /* NFTSea */,
+				85EE8B3F32F03B9C7C86AA5E /* NFTSeaTests */,
+				E0064D568877AD5785FC4656 /* NFTSeaUITests */,
+				742CB447BB2317E0FEA6EFEF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3E33CEBA2FD01957B6545310 /* Wallet */ = {
+			isa = PBXGroup;
+			children = (
+				3DB428F2B278E69254361D4C /* SecureStore.swift */,
+				D4ABF63FC6B80AD26999E869 /* UserPresence.swift */,
+				A603734F17FEB5B706D1AB46 /* WalletService.swift */,
+			);
+			path = Wallet;
+			sourceTree = "<group>";
+		};
+		3E43301916946154B5106F3A /* TableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				C481DD0017A4964E3EACC661 /* CWTableViewCells */,
+				648DD3E3752D5090BD05824F /* DividerTableViewCell */,
 			);
 			path = TableViewCells;
+			sourceTree = "<group>";
+		};
+		3F1D427763E45B746C15BED1 /* AssetsCell */ = {
+			isa = PBXGroup;
+			children = (
+				2C899375EB49F95AE54395A8 /* CollectionViewCell */,
+				0F9C254E99F471D46BCE3F21 /* AssetTableViewCell.swift */,
+				01F155F564AD36C2B1F6E170 /* AssetTableViewCell.xib */,
+			);
+			path = AssetsCell;
+			sourceTree = "<group>";
+		};
+		473A9B4448437512933554C4 /* TrendingCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				63FA1E32CD7DFFDE48327F43 /* CollectionViewCell */,
+				365E2B03E77DAD7B7836542B /* TrendingTableViewCell.swift */,
+				C9BF742E0111A9E6F2AB5166 /* TrendingTableViewCell.xib */,
+			);
+			path = TrendingCollectionCell;
+			sourceTree = "<group>";
+		};
+		476FCF259B3C221B24E74BF1 /* AllNFTsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				AE3D621BA2F5C6790FE972D1 /* AllNFTsCollectionViewCell */,
+				66189B25F1342BFCA8331A79 /* AllNFTsViewController.swift */,
+				3D98B6CC40B3507F9F4E8D27 /* AllNFTsViewController.xib */,
+			);
+			path = AllNFTsViewController;
+			sourceTree = "<group>";
+		};
+		505E0FAEDD950B95C3E4F1DE /* NFTSea */ = {
+			isa = PBXGroup;
+			children = (
+				3F806B5B5F7C0A890CBA982C /* LaunchScreen.storyboard */,
+				210182BF0CD9CBF70DE2C491 /* Main.storyboard */,
+				EDADF1822E8C3DA9767EC85F /* Models */,
+				89B30D340027B0533689A23D /* Modules */,
+				D3FC59AA1FF2235CAE2A69E6 /* Pages */,
+				91AFDF53BFED27B6A189ACCD /* Utilities */,
+				F32A8D6F44D732E3D98BCEEF /* AppDelegate.swift */,
+				D9518344314035424BB19D74 /* Assets.xcassets */,
+				7A6870B37BA5E0FBFD407257 /* CreateNFTViewController.swift */,
+				E1C219896218827862C830FD /* GoogleService-Info.plist */,
+				D17955801E22D2A059D1CF5E /* Info.plist */,
+				5323354BE6D73555F10CAD04 /* SceneDelegate.swift */,
+			);
+			path = NFTSea;
+			sourceTree = "<group>";
+		};
+		58A640DEE391C4696D459368 /* CollectionViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				37F386836B4CA0C48201213B /* NewItemCollectionViewCell.swift */,
+				434ADC6FCB9C3B52DC63B015 /* NewItemCollectionViewCell.xib */,
+			);
+			path = CollectionViewCell;
+			sourceTree = "<group>";
+		};
+		5F1C0734D9AA4C1D7508BC22 /* PagerView */ = {
+			isa = PBXGroup;
+			children = (
+				476FCF259B3C221B24E74BF1 /* AllNFTsViewController */,
+				61E80C5F363714F0A4DA7A0E /* ProfilePagerViewController.swift */,
+			);
+			path = PagerView;
+			sourceTree = "<group>";
+		};
+		63FA1E32CD7DFFDE48327F43 /* CollectionViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				C078B8B904D17AD7EEFCA5A4 /* TrendingCollectionViewCell.swift */,
+				FA79A5E36B8C55010D30E572 /* TrendingCollectionViewCell.xib */,
+			);
+			path = CollectionViewCell;
+			sourceTree = "<group>";
+		};
+		648DD3E3752D5090BD05824F /* DividerTableViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				6D3FADA9A83F0A7DE128719B /* DividOrTableViewCell.swift */,
+				61C9A86D04283F5E8F64C97A /* DividOrTableViewCell.xib */,
+			);
+			path = DividerTableViewCell;
+			sourceTree = "<group>";
+		};
+		6540A1140A5E831709F5AE0B /* ProfilePage */ = {
+			isa = PBXGroup;
+			children = (
+				5F1C0734D9AA4C1D7508BC22 /* PagerView */,
+				3B4E59427B3112EAFC7DCC53 /* ProfileViewController.swift */,
+			);
+			path = ProfilePage;
+			sourceTree = "<group>";
+		};
+		67478A8D3F0FC0112A11D6C1 /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				3C576C85B88A5A6529CBFBF4 /* CreateTabBar.swift */,
+				C2EE27D217EAE4EA083D5848 /* HomePageTabBar.swift */,
+				6ABE32185A9D8AB296C6138B /* HomeTabBarViewController.swift */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		742CB447BB2317E0FEA6EFEF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BE7A90B471C3F38C0ABD482C /* NFTSea.app */,
+				A4E8061AA321BC7A084CF912 /* NFTSeaTests.xctest */,
+				1121D17E88A49572DD1DA363 /* NFTSeaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74A71A28D77BA95E150C31AF /* Chain */ = {
+			isa = PBXGroup;
+			children = (
+				17E5F5BE86459E821F1C2D4D /* ChainConfig.swift */,
+				FFB47ECC66E091566C593915 /* EthereumRPC.swift */,
+				3D421587ADF09ACF6787B6A7 /* NFTSeaContract.swift */,
+			);
+			path = Chain;
+			sourceTree = "<group>";
+		};
+		85EE8B3F32F03B9C7C86AA5E /* NFTSeaTests */ = {
+			isa = PBXGroup;
+			children = (
+				7FCF8FF2C28D4F9E7DEDE530 /* ChainTests.swift */,
+				B9C070E0F88F957FEC9DF3EC /* WalletServiceTests.swift */,
+			);
+			path = NFTSeaTests;
+			sourceTree = "<group>";
+		};
+		89B30D340027B0533689A23D /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				74A71A28D77BA95E150C31AF /* Chain */,
+				BA1C453546313E89F0E7912C /* MultiDeviceHandler */,
+				3E33CEBA2FD01957B6545310 /* Wallet */,
+				9C743C278930AC03222230A0 /* ProfileStore.swift */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		8C8479C5282B7758AEEF9FD7 /* Videos */ = {
+			isa = PBXGroup;
+			children = (
+				80C31275346DA08F962AD75B /* splashVideo.mp4 */,
+			);
+			path = Videos;
+			sourceTree = "<group>";
+		};
+		91AFDF53BFED27B6A189ACCD /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				1FFD93C941277E363D2DF6BF /* Fonts */,
+				8C8479C5282B7758AEEF9FD7 /* Videos */,
+				46A0CA9C7ACB809E5830E98F /* Theme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AD3CDCE9B9B079E7E2D5605B /* NFTModels */ = {
+			isa = PBXGroup;
+			children = (
+				7B03F27737B90A7B7521ED19 /* NFT.swift */,
+			);
+			path = NFTModels;
+			sourceTree = "<group>";
+		};
+		AE3D621BA2F5C6790FE972D1 /* AllNFTsCollectionViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				014F706664EA4E91D6DE7B31 /* AllNFTsCollectionViewCell.swift */,
+				A56691CF61CF92EEC946E124 /* AllNFTsCollectionViewCell.xib */,
+			);
+			path = AllNFTsCollectionViewCell;
+			sourceTree = "<group>";
+		};
+		BA1C453546313E89F0E7912C /* MultiDeviceHandler */ = {
+			isa = PBXGroup;
+			children = (
+				105A4241B3912F6E5C5B88BD /* DeviceHandler.swift */,
+				D09AEE88B5DA33AC744174FD /* DeviceModel.swift */,
+			);
+			path = MultiDeviceHandler;
+			sourceTree = "<group>";
+		};
+		C481DD0017A4964E3EACC661 /* CWTableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				3193B1F689684A891065B57B /* WalletConnectTableViewCell.swift */,
+				0E1A851F3B47B98E44FD27F3 /* WalletConnectTableViewCell.xib */,
+			);
+			path = CWTableViewCells;
+			sourceTree = "<group>";
+		};
+		D3FC59AA1FF2235CAE2A69E6 /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				1BC933B36A0FB0C99CFB49BC /* HomePage */,
+				E28255D88A24398CD614B8CF /* LoginPage */,
+				6540A1140A5E831709F5AE0B /* ProfilePage */,
+				0E8B07A9A2BD01C772F1D2A1 /* Splash */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+		E0064D568877AD5785FC4656 /* NFTSeaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				650F663BC5A711D9F950B324 /* NFTSeaUITests.swift */,
+			);
+			path = NFTSeaUITests;
+			sourceTree = "<group>";
+		};
+		E28255D88A24398CD614B8CF /* LoginPage */ = {
+			isa = PBXGroup;
+			children = (
+				1DCCD7D7EBB0AE26502A42E8 /* ConnectWalletPage */,
+				B3EB334A1BF908D606C9A3B3 /* LoginViewController.swift */,
+				1F79678CEB2647C4D5010149 /* RecoveryPhraseViewController.swift */,
+			);
+			path = LoginPage;
+			sourceTree = "<group>";
+		};
+		E664204A22BB5228142D844E /* NewItemsCell */ = {
+			isa = PBXGroup;
+			children = (
+				58A640DEE391C4696D459368 /* CollectionViewCell */,
+				EA9BFEACA5A281818D758CF6 /* NewItemTableViewCell.swift */,
+				1087B1DD5C6B44598F125C44 /* NewItemTableViewCell.xib */,
+			);
+			path = NewItemsCell;
+			sourceTree = "<group>";
+		};
+		E773B760FAA3E8DA151496AE /* TableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				3F1D427763E45B746C15BED1 /* AssetsCell */,
+				E664204A22BB5228142D844E /* NewItemsCell */,
+				473A9B4448437512933554C4 /* TrendingCollectionCell */,
+			);
+			path = TableViewCells;
+			sourceTree = "<group>";
+		};
+		EDADF1822E8C3DA9767EC85F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AD3CDCE9B9B079E7E2D5605B /* NFTModels */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		2D972C13284CA60C00982455 /* NFTSea */ = {
+		31264A92602B8F0817B656ED /* NFTSea */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2D972C28284CA60D00982455 /* Build configuration list for PBXNativeTarget "NFTSea" */;
+			buildConfigurationList = 3F11EB6B01C678561339B716 /* Build configuration list for PBXNativeTarget "NFTSea" */;
 			buildPhases = (
-				156A129C0E9649AD3ABBECDC /* [CP] Check Pods Manifest.lock */,
-				2D972C10284CA60C00982455 /* Sources */,
-				2D972C11284CA60C00982455 /* Frameworks */,
-				2D972C12284CA60C00982455 /* Resources */,
-				59398E9AAFB573D3893D0640 /* [CP] Embed Pods Frameworks */,
+				228F1EAB1AF615B7434963D7 /* Sources */,
+				704D0A0CF7E8B9A71C07CA87 /* Resources */,
+				A4229370BDDBB866083F99E9 /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = NFTSea;
+			packageProductDependencies = (
+				E2BE7D0F4811EE7203087C34 /* web3swift */,
+				2D75A501678DCD10C41AA1F2 /* Tabman */,
+				7F046085A16591628F78AF20 /* FirebaseFirestore */,
+			);
 			productName = NFTSea;
-			productReference = 2D972C14284CA60C00982455 /* NFTSea.app */;
+			productReference = BE7A90B471C3F38C0ABD482C /* NFTSea.app */;
 			productType = "com.apple.product-type.application";
+		};
+		6A0528CAC550E0D09607B4F5 /* NFTSeaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2873F1F6E32D6E9589B0BB7 /* Build configuration list for PBXNativeTarget "NFTSeaUITests" */;
+			buildPhases = (
+				719CF2C2BC81904A2E280848 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1F242E78AED7F3401E5902B2 /* PBXTargetDependency */,
+			);
+			name = NFTSeaUITests;
+			packageProductDependencies = (
+			);
+			productName = NFTSeaUITests;
+			productReference = 1121D17E88A49572DD1DA363 /* NFTSeaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C21DE3543549E1569C5DDD07 /* NFTSeaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B53DC496A43BD97B8169AB07 /* Build configuration list for PBXNativeTarget "NFTSeaTests" */;
+			buildPhases = (
+				E3A706A4C76F8A948BE22EB5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDF98DD242479906DF28ABE1 /* PBXTargetDependency */,
+			);
+			name = NFTSeaTests;
+			packageProductDependencies = (
+			);
+			productName = NFTSeaTests;
+			productReference = A4E8061AA321BC7A084CF912 /* NFTSeaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		2D972C0C284CA60C00982455 /* Project object */ = {
+		3B0B70524A048F690A6C5129 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1300;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
-					2D972C13284CA60C00982455 = {
-						CreatedOnToolsVersion = 13.0;
+					31264A92602B8F0817B656ED = {
+						DevelopmentTeam = F2XURX372U;
+						ProvisioningStyle = Automatic;
+					};
+					6A0528CAC550E0D09607B4F5 = {
+						DevelopmentTeam = F2XURX372U;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 31264A92602B8F0817B656ED;
+					};
+					C21DE3543549E1569C5DDD07 = {
+						DevelopmentTeam = F2XURX372U;
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
-			buildConfigurationList = 2D972C0F284CA60C00982455 /* Build configuration list for PBXProject "NFTSea" */;
-			compatibilityVersion = "Xcode 13.0";
+			buildConfigurationList = 918DB82D7130773A7BB0DC78 /* Build configuration list for PBXProject "NFTSea" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 2D972C0B284CA60C00982455;
-			productRefGroup = 2D972C15284CA60C00982455 /* Products */;
+			mainGroup = 2E21F7154B79D050E19194A9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9F012526F6FA76AEC09BBC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				49697B3D366D3FB8F0375E8D /* XCRemoteSwiftPackageReference "Tabman" */,
+				0A7969BB80A361EC461946A4 /* XCRemoteSwiftPackageReference "web3swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 742CB447BB2317E0FEA6EFEF /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				2D972C13284CA60C00982455 /* NFTSea */,
+				31264A92602B8F0817B656ED /* NFTSea */,
+				C21DE3543549E1569C5DDD07 /* NFTSeaTests */,
+				6A0528CAC550E0D09607B4F5 /* NFTSeaUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2D972C12284CA60C00982455 /* Resources */ = {
+		704D0A0CF7E8B9A71C07CA87 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2D2E4A65285EF2200093CE15 /* Inter-SemiBold.ttf in Resources */,
-				2D2C3B4E284F5DF700F16CF5 /* NewItemCollectionViewCell.xib in Resources */,
-				2D2C3B44284F5D7400F16CF5 /* TrendingTableViewCell.xib in Resources */,
-				2D05514D285AFED000B37BEC /* WalletConnectTableViewCell.xib in Resources */,
-				2D2E4A6E285F4F9B0093CE15 /* GoogleService-Info.plist in Resources */,
-				2DAF3193284DD89000FE8C81 /* SourceSansPro-Regular.ttf in Resources */,
-				2D2C3B52284F5E1800F16CF5 /* NewItemTableViewCell.xib in Resources */,
-				2D2C3B49284F5DBE00F16CF5 /* TrendingCollectionViewCell.xib in Resources */,
-				2DBBD7C42862E87700971A48 /* AllNFTsCollectionViewCell.xib in Resources */,
-				2DBBD7CB2862FE2600971A48 /* AllNFTsViewController.xib in Resources */,
-				2D972C37284CC0B800982455 /* splashVideo.mp4 in Resources */,
-				2DAF31A1284E3A4F00FE8C81 /* AssetTableViewCell.xib in Resources */,
-				2D972C24284CA60D00982455 /* LaunchScreen.storyboard in Resources */,
-				2DAF31A5284E3A7F00FE8C81 /* AssetCollectionViewCell.xib in Resources */,
-				2D05515B285B427C00B37BEC /* Inter-Bold.ttf in Resources */,
-				2D972C21284CA60D00982455 /* Assets.xcassets in Resources */,
-				2D055154285B33AE00B37BEC /* SourceSansPro-SemiBold.ttf in Resources */,
-				2D055159285B34F500B37BEC /* DividOrTableViewCell.xib in Resources */,
-				2D972C1F284CA60C00982455 /* Main.storyboard in Resources */,
-				2D2C3B54284F928B00F16CF5 /* SourceSansPro-Bold.ttf in Resources */,
+				2C594622F516F730D19DBF87 /* AllNFTsCollectionViewCell.xib in Resources */,
+				927F44A6442CD62907FE05D0 /* AllNFTsViewController.xib in Resources */,
+				F5B03C8AE012A5EC49B13978 /* AssetCollectionViewCell.xib in Resources */,
+				899C2FF74F2FC548208A77EA /* AssetTableViewCell.xib in Resources */,
+				AEA418CDE066640A547B9C46 /* Assets.xcassets in Resources */,
+				BB148C95FE7B67C93DA4C066 /* DividOrTableViewCell.xib in Resources */,
+				B86D6FCC5FB971A7A650836F /* GoogleService-Info.plist in Resources */,
+				FA1A705DF4812E20F6FF5C8E /* Inter-Bold.ttf in Resources */,
+				BE510B2566EF7E973BC97915 /* Inter-SemiBold.ttf in Resources */,
+				37DB46E3A1A9BFEFBB9B4555 /* LaunchScreen.storyboard in Resources */,
+				1F4225C516D01E6ED74166A5 /* Main.storyboard in Resources */,
+				B10723C5481F902CDBB01318 /* NewItemCollectionViewCell.xib in Resources */,
+				9D4681F4130C5E02B67A75FE /* NewItemTableViewCell.xib in Resources */,
+				E118DDF7789F57BC876CF354 /* SourceSansPro-Bold.ttf in Resources */,
+				BBB8F8D3072CF065DEC424E6 /* SourceSansPro-Regular.ttf in Resources */,
+				180E9FE6FBE7849E40EF0770 /* SourceSansPro-SemiBold.ttf in Resources */,
+				1ED4A006EAF8A52C28A148D6 /* TrendingCollectionViewCell.xib in Resources */,
+				7074DB88FABEA6BAA518ABAE /* TrendingTableViewCell.xib in Resources */,
+				34F13A271BE1983B124AEFD5 /* WalletConnectTableViewCell.xib in Resources */,
+				4E3AAEAFF5DD61D5026FC4C4 /* splashVideo.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		156A129C0E9649AD3ABBECDC /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-NFTSea-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		59398E9AAFB573D3893D0640 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-NFTSea/Pods-NFTSea-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-NFTSea/Pods-NFTSea-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-NFTSea/Pods-NFTSea-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		2D972C10284CA60C00982455 /* Sources */ = {
+		228F1EAB1AF615B7434963D7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2DE585592850BA04009147D8 /* HomeTabBarViewController.swift in Sources */,
-				2D698BD62858B9FA00F1F72E /* WalletModel.swift in Sources */,
-				2D8EA1D82869D71D008FD477 /* API_Handler.swift in Sources */,
-				2DE585652850CF5F009147D8 /* HomePageTabBar.swift in Sources */,
-				2D972C18284CA60C00982455 /* AppDelegate.swift in Sources */,
-				2DE585632850CB34009147D8 /* CreateNFTViewController.swift in Sources */,
-				2D698BCE2858633300F1F72E /* DeviceHandler.swift in Sources */,
-				2D2C3B4D284F5DF700F16CF5 /* NewItemCollectionViewCell.swift in Sources */,
-				2D698BD22858B85C00F1F72E /* LoginViewController.swift in Sources */,
-				2D055158285B34F500B37BEC /* DividOrTableViewCell.swift in Sources */,
-				2DBBD7C32862E87700971A48 /* AllNFTsCollectionViewCell.swift in Sources */,
-				2DBBD7CA2862FE2600971A48 /* AllNFTsViewController.swift in Sources */,
-				2D2E4A71285F5E560093CE15 /* ProfileViewController.swift in Sources */,
-				2D2C3B48284F5DBE00F16CF5 /* TrendingCollectionViewCell.swift in Sources */,
-				2DE97EB028647C4B00C15BBC /* TokenModel.swift in Sources */,
-				2D3F5552286B3EBF00AEC010 /* HotCollectionsModel.swift in Sources */,
-				2DAF31A0284E3A4F00FE8C81 /* AssetTableViewCell.swift in Sources */,
-				2D4AFE992861A5DD00AE432B /* ProfilePagerViewController.swift in Sources */,
-				2D2C3B43284F5D7400F16CF5 /* TrendingTableViewCell.swift in Sources */,
-				2D05515D285B684E00B37BEC /* InputModalViewController.swift in Sources */,
-				2DAF31A4284E3A7F00FE8C81 /* AssetCollectionViewCell.swift in Sources */,
-				2D2C3B51284F5E1800F16CF5 /* NewItemTableViewCell.swift in Sources */,
-				2DE5855B2850C186009147D8 /* CreateTabBar.swift in Sources */,
-				2DBBD7C72862EA9F00971A48 /* ImportedNFTModel.swift in Sources */,
-				2DF6B04A2859D5F4002F48A6 /* ConnectWalletViewController.swift in Sources */,
-				2DE5855D2850C5F1009147D8 /* MYNFTsViewController.swift in Sources */,
-				2DE5855F2850C836009147D8 /* ThirdTab.swift in Sources */,
-				2D2E4A6C285F41160093CE15 /* WalletInit.swift in Sources */,
-				2D972C2E284CB60A00982455 /* SplashViewController.swift in Sources */,
-				2D698BCF2858633300F1F72E /* DeviceModel.swift in Sources */,
-				2D05514C285AFED000B37BEC /* WalletConnectTableViewCell.swift in Sources */,
-				2D1C2563284CD28F009F8ADB /* HomeViewController.swift in Sources */,
+				2FE7C51579181B61A653BBCA /* AllNFTsCollectionViewCell.swift in Sources */,
+				FD4B8E634B79CC410FAE8C4F /* AllNFTsViewController.swift in Sources */,
+				A979C1353529F6378F5EDE3E /* AppDelegate.swift in Sources */,
+				2E194A97792B37710A6F95C9 /* AssetCollectionViewCell.swift in Sources */,
+				00C28E46C891D5EFD6AB9915 /* AssetTableViewCell.swift in Sources */,
+				07A6ACCBC76FE42599F0E672 /* ChainConfig.swift in Sources */,
+				F620BD81E6216688AB581466 /* ConnectWalletViewController.swift in Sources */,
+				7DAC31846849EFDCF7179F05 /* CreateNFTViewController.swift in Sources */,
+				46E7CE521471BD27AD079523 /* CreateTabBar.swift in Sources */,
+				74AD92C911F98491AE0BE17E /* DeviceHandler.swift in Sources */,
+				550DEF6D60F692FC09D91EE0 /* DeviceModel.swift in Sources */,
+				170746668E151D29E8279C0A /* DividOrTableViewCell.swift in Sources */,
+				B65103A503237D26F7E0BCD3 /* EthereumRPC.swift in Sources */,
+				8EC1171DD64098618D7FD56F /* HomePageTabBar.swift in Sources */,
+				3B66F502F624F81261ABB984 /* HomeTabBarViewController.swift in Sources */,
+				03ECF957B18A5D0841ACE41F /* HomeViewController.swift in Sources */,
+				069C394472949382E175E213 /* InputModalViewController.swift in Sources */,
+				D9EF2FC4EFD9D554436AAEAB /* LoginViewController.swift in Sources */,
+				B6BE447BA4F31C53A7BED6E1 /* NFT.swift in Sources */,
+				DCF05C309D4FFFD1E2CCBC27 /* NFTSeaContract.swift in Sources */,
+				FC58EF90123EAF3BFC8BFD73 /* NewItemCollectionViewCell.swift in Sources */,
+				8840004F5A917A798CFBA6A7 /* NewItemTableViewCell.swift in Sources */,
+				5FB097B77E69DB3A0AB89A21 /* ProfilePagerViewController.swift in Sources */,
+				75F2F90670BD5A25BFF7B4C5 /* ProfileStore.swift in Sources */,
+				833B1054B89A1D2723639290 /* ProfileViewController.swift in Sources */,
+				1342EFD29B015908D0C9CBB9 /* RecoveryPhraseViewController.swift in Sources */,
+				F53441DF7C3EFABEE541D833 /* SceneDelegate.swift in Sources */,
+				A297C083B6256A4221F85BDE /* SecureStore.swift in Sources */,
+				55330814287497CADD7C3A25 /* SplashViewController.swift in Sources */,
+				60D677A0227659A84F659B91 /* Theme.swift in Sources */,
+				17C23C5DBECD3E8474CACF84 /* TrendingCollectionViewCell.swift in Sources */,
+				6A7C4A4FBB1D53D6B9841256 /* TrendingTableViewCell.swift in Sources */,
+				9C0D452E4B81A10E11C32A07 /* UserPresence.swift in Sources */,
+				C88D18B690D6C980AFA407FF /* WalletConnectTableViewCell.swift in Sources */,
+				6C871CFC05A2819046ED5579 /* WalletService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		719CF2C2BC81904A2E280848 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				627F99BE5B9D49C82E4669BE /* NFTSeaUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3A706A4C76F8A948BE22EB5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02B78F644942E8D8954B45E6 /* ChainTests.swift in Sources */,
+				34EFAB7A63CFE4DCB0C478F1 /* WalletServiceTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		1F242E78AED7F3401E5902B2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31264A92602B8F0817B656ED /* NFTSea */;
+			targetProxy = DA9D863346BF42C9F73BFB8F /* PBXContainerItemProxy */;
+		};
+		EDF98DD242479906DF28ABE1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31264A92602B8F0817B656ED /* NFTSea */;
+			targetProxy = D7E095F269C91F7749C6D3C9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin PBXVariantGroup section */
-		2D972C1D284CA60C00982455 /* Main.storyboard */ = {
+		210182BF0CD9CBF70DE2C491 /* Main.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				2D972C1E284CA60C00982455 /* Base */,
+				D19A6E3789263DE937C608B3 /* Base */,
 			);
 			name = Main.storyboard;
 			sourceTree = "<group>";
 		};
-		2D972C22284CA60D00982455 /* LaunchScreen.storyboard */ = {
+		3F806B5B5F7C0A890CBA982C /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				2D972C23284CA60D00982455 /* Base */,
+				78F580A9C7F335E7D4C46FFC /* Base */,
 			);
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
@@ -650,74 +734,81 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		2D972C26284CA60D00982455 /* Debug */ = {
+		25EEDF17923C105518FA1B78 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = NFTSea/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
+					"@executable_path/Frameworks",
 				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSea;
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3D3A2CEF70313DC1E149EEBF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSeaUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NFTSea;
 			};
 			name = Debug;
 		};
-		2D972C27284CA60D00982455 /* Release */ = {
+		A14A2E8B37C10F716B2C0D3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSeaTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NFTSea.app/NFTSea";
+			};
+			name = Release;
+		};
+		AD5C6BB08B96D9A4D50C6EAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSeaTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NFTSea.app/NFTSea";
+			};
+			name = Debug;
+		};
+		AE3575EB5AA32699AD864A11 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -744,8 +835,11 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = F2XURX372U;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -757,97 +851,205 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				VALIDATE_PRODUCT = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
-		2D972C29284CA60D00982455 /* Debug */ = {
+		D5F80F969BD30112272AB173 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C4468C422861D37D582FD197 /* Pods-NFTSea.debug.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = F2XURX372U;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = NFTSea/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = (
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
 					"$(inherited)",
-					"@executable_path/Frameworks",
+					"DEBUG=1",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSea;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		2D972C2A284CA60D00982455 /* Release */ = {
+		EA53EF4D8C88CF2D42AD80B9 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8B6A5267768D7089668558B2 /* Pods-NFTSea.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = F2XURX372U;
-				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = NFTSea/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSea;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F0143562CCF70FE78A1F3BF8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ron.NFTSeaUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NFTSea;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2D972C0F284CA60C00982455 /* Build configuration list for PBXProject "NFTSea" */ = {
+		3F11EB6B01C678561339B716 /* Build configuration list for PBXNativeTarget "NFTSea" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2D972C26284CA60D00982455 /* Debug */,
-				2D972C27284CA60D00982455 /* Release */,
+				EA53EF4D8C88CF2D42AD80B9 /* Debug */,
+				25EEDF17923C105518FA1B78 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		2D972C28284CA60D00982455 /* Build configuration list for PBXNativeTarget "NFTSea" */ = {
+		918DB82D7130773A7BB0DC78 /* Build configuration list for PBXProject "NFTSea" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2D972C29284CA60D00982455 /* Debug */,
-				2D972C2A284CA60D00982455 /* Release */,
+				D5F80F969BD30112272AB173 /* Debug */,
+				AE3575EB5AA32699AD864A11 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		B53DC496A43BD97B8169AB07 /* Build configuration list for PBXNativeTarget "NFTSeaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD5C6BB08B96D9A4D50C6EAF /* Debug */,
+				A14A2E8B37C10F716B2C0D3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D2873F1F6E32D6E9589B0BB7 /* Build configuration list for PBXNativeTarget "NFTSeaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D3A2CEF70313DC1E149EEBF /* Debug */,
+				F0143562CCF70FE78A1F3BF8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0A7969BB80A361EC461946A4 /* XCRemoteSwiftPackageReference "web3swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/web3swift-team/web3swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.4.2;
+			};
+		};
+		49697B3D366D3FB8F0375E8D /* XCRemoteSwiftPackageReference "Tabman" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/uias/Tabman.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.1;
+			};
+		};
+		9F012526F6FA76AEC09BBC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2D75A501678DCD10C41AA1F2 /* Tabman */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49697B3D366D3FB8F0375E8D /* XCRemoteSwiftPackageReference "Tabman" */;
+			productName = Tabman;
+		};
+		7F046085A16591628F78AF20 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9F012526F6FA76AEC09BBC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		E2BE7D0F4811EE7203087C34 /* web3swift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A7969BB80A361EC461946A4 /* XCRemoteSwiftPackageReference "web3swift" */;
+			productName = web3swift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 2D972C0C284CA60C00982455 /* Project object */;
+	rootObject = 3B0B70524A048F690A6C5129 /* Project object */;
 }

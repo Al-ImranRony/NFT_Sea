@@ -24,11 +24,11 @@ class NewItemTableViewCell: UITableViewCell, UICollectionViewDelegate, UICollect
     func configure(with model: [Model]) {
         self.newItemModel = model
         newItemCollectionView.reloadData()
-        seeAllButton.titleLabel?.font = UIFont(name: "SourceSansPro-Regular", size: 12)
+        // There is no full list to open until the marketplace exists.
+        seeAllButton.isHidden = true
     }
 
     @IBAction func didPressRightIndicator(_ sender: Any) {
-        print("Recent Items will be shown...")
     }
     
     override func awakeFromNib() {
@@ -58,9 +58,6 @@ class NewItemTableViewCell: UITableViewCell, UICollectionViewDelegate, UICollect
     }
     
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
-        print("Name :", newItemModel[indexPath.row].itemName)
-        print("Price :", newItemModel[indexPath.row].priceTag)
-        print("Owner :", newItemModel[indexPath.row].categoryName)
     }
     
     func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexpath: IndexPath) -> CGSize {

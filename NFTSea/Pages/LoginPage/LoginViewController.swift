@@ -13,13 +13,14 @@ class LoginViewController: UIViewController {
     
     override func viewDidLoad() {
 
+        super.viewDidLoad()
+
+        connectWalletButton.setTitle("Get started", for: .normal)
+        connectWalletButton.setTitleColor(.white, for: .normal)
+        connectWalletButton.titleLabel?.font = Theme.font(17, bold: true)
+        connectWalletButton.backgroundColor = Theme.accent
         connectWalletButton.layer.cornerRadius = 24
         
-    }
-    
-    override func viewDidLayoutSubviews() {
-        super.viewDidLayoutSubviews()
-        connectWalletButton.titleLabel?.text = ""
     }
     
     @IBAction func didPressConnectButton(_ sender: Any) {

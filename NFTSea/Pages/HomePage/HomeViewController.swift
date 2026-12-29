@@ -6,8 +6,6 @@
 //
 
 import UIKit
-import SwiftyJSON
-import CoreMedia
 
 struct Model  {
     let itemName: String
@@ -23,7 +21,7 @@ struct Model  {
     }
 }
 
-class HomeViewController: UIViewController, UISearchBarDelegate{
+class HomeViewController: UIViewController {
     
     @IBOutlet weak var menuButton: UIButton!
     @IBOutlet weak var titleLabel: UILabel!
@@ -31,16 +29,11 @@ class HomeViewController: UIViewController, UISearchBarDelegate{
     
     @IBOutlet var table: UITableView!
     var assetModel = [Model]()
-//    var hotCollectionsAPI = APIHandler(apiURL: "")
-    var hotCollections: [String] = []
     
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        menuButton.titleLabel?.text = nil
-        
-        //UI - Search Bar portion
-        searchBarSetup()
+        showPreviewNote()
         
         //TableView
         table.register(AssetTableViewCell.nib(), forCellReuseIdentifier: AssetTableViewCell.identifier)
@@ -53,8 +46,6 @@ class HomeViewController: UIViewController, UISearchBarDelegate{
         table.backgroundColor = UIColor(red: 31/255, green: 27/255, blue: 49/255, alpha: 1.0)
         
         modelInit()
-        getRequestOnAPI()
-        getHotCollectionsImageFromOpensea()
     }
     
     override func viewWillAppear(_ animated: Bool) {
@@ -62,126 +53,30 @@ class HomeViewController: UIViewController, UISearchBarDelegate{
         table.reloadData()
     }
     
-    func modelInit() {
-        assetModel.append(Model(itemName: "asset1", itemImageName: "asset1", categoryName: "Collection1", priceTag: "0.8ETH"))
-        assetModel.append(Model(itemName: "asset2", itemImageName: "asset2", categoryName: "Collection1", priceTag: "0.32987ETH"))
-        assetModel.append(Model(itemName: "asset3", itemImageName: "asset3", categoryName: "Collection1", priceTag: "0.893276ETH"))
-        assetModel.append(Model(itemName: "asset4", itemImageName: "asset4", categoryName: "Collection1", priceTag: "0.92374ETH"))
+    /// Sample content that previews the marketplace design. Real tokens are in the NFTs and Latest tabs.
+    private func modelInit() {
+        assetModel = [("Wildflowers", "asset1"), ("Berries", "asset2"), ("Eggs", "asset3"), ("Apple", "asset4")].map {
+            Model(itemName: $0.0, itemImageName: $0.1, categoryName: "Sample", priceTag: "Sample")
+        }
     }
 
     
-    @IBAction func menuButtonPressed(_ sender: Any) {
-        print("Menu dekhba ? Wait...")
-    }
+    @IBAction func menuButtonPressed(_ sender: Any) {}
 
-    public func searchBarSetup() {
-        //TODO: font and weight for custom
-        
-        searchBar.delegate = self
-        searchBar.isTranslucent = false
-        searchBar.placeholder = "Collection, item or user"
-        searchBar.setImage(UIImage(named: "search"), for: .search, state: .normal)
-        searchBar.setPositionAdjustment(UIOffset(horizontal: 7, vertical: 0), for: .search)
-        //SearchBar textField BG as a color image
-        let searchTextFieldBGColor = UIColor(red: 31/255, green: 27/255, blue: 49/255, alpha: 1.0)
-        let image = getImageWithColor(color: searchTextFieldBGColor, size: CGSize(width: searchBar.bounds.width, height: 44))
-        searchBar.setSearchFieldBackgroundImage(image, for: .normal)
-        let forTextField = searchBar.value(forKey: "searchField") as? UITextField
-        forTextField?.borderStyle = .none
-        var bounds: CGRect
-        bounds = forTextField!.frame
-        bounds.size.height = 44
-        forTextField?.bounds = bounds
-        forTextField?.textColor = UIColor(red: 178/255, green: 181/255, blue: 185/255, alpha: 1.0)
-        forTextField?.font = UIFont(name: "SourceSansPro-Regular", size: 15)
-        forTextField?.clipsToBounds = true
-        forTextField?.layer.cornerRadius = 22
-        forTextField?.layer.borderColor = CGColor(red: 135/255, green: 123/255, blue: 183/255, alpha: 1.0)
-        forTextField?.layer.borderWidth = 0.5
+    /// Search and the menu belong to the marketplace, which isn't built yet, so a note takes their place.
+    private func showPreviewNote() {
+        menuButton.isHidden = true
+        searchBar.isHidden = true
+        let note = Theme.label("A design preview with sample items. Real NFTs are in the NFTs and Latest tabs.", size: 14, color: Theme.secondaryText)
+        note.textAlignment = .center
+        note.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(note)
+        NSLayoutConstraint.activate([
+            note.centerYAnchor.constraint(equalTo: searchBar.centerYAnchor),
+            note.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 32),
+            note.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -32),
+        ])
     }
-    
-    func getImageWithColor(color: UIColor, size: CGSize) -> UIImage {
-        let rect = CGRect(x: 0, y: 0, width: size.width, height: size.height)
-        UIGraphicsBeginImageContextWithOptions(size, false, 0)
-        color.setFill()
-        UIRectFill(rect)
-        let image: UIImage = UIGraphicsGetImageFromCurrentImageContext()!
-        UIGraphicsEndImageContext()
-        return image
-    }
-    
-    func getRequestOnAPI() {
-        let apiUrl = "https://top-nft-collections-and-sales.p.rapidapi.com/collections/30d?rapidapi-key=05fb8988e2msh67a2a9f248dfa1bp16e54bjsn316775b01d85"
-        let url = URL(string: apiUrl)
-        
-        let task = URLSession.shared.dataTask(with: url!, completionHandler: { [self](data, response, error) in
-            if let error = error {
-                print("Error with fetching films: \(error)")
-                return
-            }
-            
-            guard let httpResponse = response as? HTTPURLResponse, (200...299).contains(httpResponse.statusCode) else {
-                print("Error ! Status: \(response)")
-                return
-            }
-            
-            if let data = data {
-                do {
-                    let jsonData = try? JSON(data: data)
-                    let jsonArray = jsonData?.arrayValue
-                    
-                    for index in (0...jsonArray!.count-1) {
-                        hotCollections.append(jsonArray![index]["collection_name"].stringValue)
-                    }
-                    
-                } catch {
-                    print(error.localizedDescription)
-                }
-            }
-        })
-        task.resume()
-    }
-    
-    func getHotCollectionsImageFromOpensea() {
-        let collectionName = "okay-boys"
-        let apiUrl = "https://testnets-api.opensea.io/api/v1/collection/\(collectionName)"
-        let url = URL(string: apiUrl)
-        
-        let task = URLSession.shared.dataTask(with: url!, completionHandler: { [self](data, response, error) in
-            if let error = error {
-                print("Error with fetching films: \(error)")
-                return
-            }
-            
-            guard let httpResponse = response as? HTTPURLResponse, (200...299).contains(httpResponse.statusCode) else {
-                print("Error ! Status: \(response)")
-                return
-            }
-            
-            if let data = data {
-                do {
-                    let tokenResponse = try? JSON(data: data)
-                    let assetData = tokenResponse!["collection"]["image_url"]
-                    print(assetData)
-//                    if let assetsArray = assetData.array {
-//                        tokens = assetsArray.map({Tokens(json: $0)})
-//                        print("opensea: ", assetsArray.count)
-//                        for index in (0...assetsArray.count-1) {
-//                            print("array \(index):  \(assetsArray[index]["name"])")
-//                            assets.append(tokenDetails(tokenName: assetsArray[index]["name"].stringValue, tokenContractName: "", tokenID: assetsArray[index]["token_id"].stringValue, tokenImageURL: assetsArray[index]["image_thumbnail_url"].stringValue))
-//                        }
-//                        DispatchQueue.main.async {
-//                            allNFTsCollectionView.reloadData()
-//                        }
-//                    }
-                } catch {
-                    print(error.localizedDescription)
-                }
-            }
-        })
-        task.resume()
-    }
-    
 }
 
 extension HomeViewController: UITableViewDelegate, UITableViewDataSource {

@@ -7,13 +7,9 @@
 
 import UIKit
 
-protocol InputModalDelegate {
-    func showInputViewOnPress()
-}
-
 class WalletConnectTableViewCell: UITableViewCell {
     
-    var inputModalDelegate: InputModalDelegate?
+    private var onPress: (() -> Void)?
     
     @IBOutlet weak var wcButtonImageView: UIImageView!
     @IBOutlet weak var wcButtonLabel: UILabel!
@@ -27,16 +23,9 @@ class WalletConnectTableViewCell: UITableViewCell {
 
     override func awakeFromNib() {
         super.awakeFromNib()
-        // Initialization code
         setupButton()
     }
 
-    override func setSelected(_ selected: Bool, animated: Bool) {
-        super.setSelected(selected, animated: animated)
-
-        // Configure the view for the selected state
-    }
-    
     func setupButton () {
         walletConnectButton.layer.cornerRadius = 27
         walletConnectButton.setTitle("", for: .normal)
@@ -46,8 +35,18 @@ class WalletConnectTableViewCell: UITableViewCell {
         self.selectionStyle = .none
     }
     
+    func configure(title: String, symbol: String, onPress: @escaping () -> Void) {
+        wcButtonImageView.image = UIImage(systemName: symbol)
+        wcButtonImageView.tintColor = .white
+        wcButtonImageView.contentMode = .scaleAspectFit
+        wcButtonLabel.text = title
+        wcButtonLabel.isAccessibilityElement = false
+        walletConnectButton.accessibilityLabel = title
+        self.onPress = onPress
+    }
+
     @IBAction func didPressCWButton(_ sender: Any) {
-        inputModalDelegate?.showInputViewOnPress()
+        onPress?()
     }
 }
 

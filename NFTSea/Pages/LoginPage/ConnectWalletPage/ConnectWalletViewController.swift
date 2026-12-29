@@ -2,104 +2,100 @@
 //  ConnectWalletViewController.swift
 //  NFTSea
 //
-//  Created by Bitmorpher 4 on 6/15/22.
-//
 
-import Foundation
 import UIKit
 
-
 class ConnectWalletViewController: UIViewController, UITableViewDelegate, UITableViewDataSource {
-    
+
+    private enum Row {
+        case create, divider, importPhrase, importKey
+
+        var title: String {
+            switch self {
+            case .create: return "Create a new wallet"
+            case .divider: return ""
+            case .importPhrase: return "Import recovery phrase"
+            case .importKey: return "Import private key"
+            }
+        }
+
+        var symbol: String {
+            switch self {
+            case .create: return "plus.circle"
+            case .divider: return ""
+            case .importPhrase: return "text.justify"
+            case .importKey: return "key"
+            }
+        }
+    }
+
     @IBOutlet weak var topLabel: UILabel!
     @IBOutlet weak var cwTableView: UITableView!
-    
-    
+
+    private let rows: [Row] = [.create, .divider, .importPhrase, .importKey]
+
     override func viewDidLoad() {
         super.viewDidLoad()
-        
-        topLabel.text = "Choose one of the available wallet providers to connect wallet."
+
+        topLabel.text = "NFT Sea runs on the \(ChainConfig.current.name) test network. Don't import a wallet that holds real funds."
         topLabel.textColor = .white
-        topLabel.font = UIFont(name: "SourceSansPro-SemiBold", size: 16)
-        topLabel.numberOfLines = 2
-        
+        topLabel.font = Theme.font(16, bold: true)
+        topLabel.numberOfLines = 0
+
         cwTableView.register(WalletConnectTableViewCell.nib(), forCellReuseIdentifier: WalletConnectTableViewCell.identifier)
         cwTableView.register(DividOrTableViewCell.nib(), forCellReuseIdentifier: DividOrTableViewCell.identifier)
         cwTableView.delegate = self
         cwTableView.dataSource = self
-        
-        self.cwTableView.separatorStyle = .none
+        cwTableView.separatorStyle = .none
     }
-    
-    //TableView DDF functions
+
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        6
+        rows.count
     }
-    
+
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        
-        if (indexPath.row == 0) {
-            let wcTableCell = cwTableView.dequeueReusableCell(withIdentifier: WalletConnectTableViewCell.identifier, for: indexPath) as! WalletConnectTableViewCell
-            wcTableCell.wcButtonImageView.image = UIImage(named: "metamaskLogo")
-            wcTableCell.wcButtonLabel.text = "MetaMask"
-            
-            wcTableCell.inputModalDelegate = self
-            return wcTableCell
-            
-        } else if (indexPath.row == 1) {
-            let wcTableCell = cwTableView.dequeueReusableCell(withIdentifier: WalletConnectTableViewCell.identifier, for: indexPath) as! WalletConnectTableViewCell
-            wcTableCell.wcButtonImageView.image = UIImage(named: "coinbaseLogo")
-            wcTableCell.wcButtonLabel.text = "Coinbase"
-            
-            wcTableCell.inputModalDelegate = self
-            return wcTableCell
-
-        } else if (indexPath.row == 2) {
-            let wcTableCell = cwTableView.dequeueReusableCell(withIdentifier: WalletConnectTableViewCell.identifier, for: indexPath) as! WalletConnectTableViewCell
-            wcTableCell.wcButtonImageView.image = UIImage(named: "trustLogo")
-            wcTableCell.wcButtonLabel.text = "TrustWallet"
-            
-            wcTableCell.inputModalDelegate = self
-            return wcTableCell
-
-        } else if (indexPath.row == 3) {
-            let wcTableCell = cwTableView.dequeueReusableCell(withIdentifier: WalletConnectTableViewCell.identifier, for: indexPath) as! WalletConnectTableViewCell
-            wcTableCell.wcButtonImageView.image = UIImage(named: "formeticLogo")
-            wcTableCell.wcButtonLabel.text = "Formetic"
-            
-            wcTableCell.inputModalDelegate = self
-            return wcTableCell
-
-        } else if (indexPath.row == 4) {
-            let wcTableCell = cwTableView.dequeueReusableCell(withIdentifier: DividOrTableViewCell.identifier, for: indexPath) as! DividOrTableViewCell
-
-            wcTableCell.selectionStyle = .none
-            return wcTableCell
-
-        } else {
-            let wcTableCell = cwTableView.dequeueReusableCell(withIdentifier: WalletConnectTableViewCell.identifier, for: indexPath) as! WalletConnectTableViewCell
-            wcTableCell.wcButtonLabel.text = "Other Wallet"
-            
-            wcTableCell.inputModalDelegate = self
-            return wcTableCell
+        let row = rows[indexPath.row]
+        if row == .divider {
+            let cell = tableView.dequeueReusableCell(withIdentifier: DividOrTableViewCell.identifier, for: indexPath)
+            cell.selectionStyle = .none
+            return cell
         }
+        let cell = tableView.dequeueReusableCell(withIdentifier: WalletConnectTableViewCell.identifier, for: indexPath) as! WalletConnectTableViewCell
+        cell.configure(title: row.title, symbol: row.symbol) { [weak self] in self?.select(row) }
+        return cell
     }
-    
-    
+
     func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
         return 74
     }
-}
 
-extension ConnectWalletViewController: InputModalDelegate {
-    func showInputViewOnPress() {
-        print("Button pressed...")
-
-        let inputModalVC = storyBoard.instantiateViewController(withIdentifier: "InputModalViewController") as! InputModalViewController
-        navigationController?.isNavigationBarHidden = true
-        inputModalVC.modalPresentationStyle = .overCurrentContext
-        navigationController?.present(inputModalVC, animated: true, completion: nil)
+    private func select(_ row: Row) {
+        switch row {
+        case .create: createWallet()
+        case .importPhrase: showImport(.phrase)
+        case .importKey: showImport(.privateKey)
+        case .divider: break
+        }
     }
-    
-    
+
+    private func createWallet() {
+        do {
+            let phrase = try WalletService.shared.createWallet()
+            let phraseVC = RecoveryPhraseViewController(phrase: phrase) { [weak self] in
+                SceneDelegate.show(HomeTabBarViewController(), from: self?.view)
+            }
+            present(phraseVC, animated: true)
+        } catch {
+            showMessage("Wallet not created", error.localizedDescription)
+        }
+    }
+
+    private func showImport(_ kind: InputModalViewController.Kind) {
+        let importVC = storyBoard.instantiateViewController(withIdentifier: "InputModalViewController") as! InputModalViewController
+        importVC.kind = kind
+        importVC.onImport = { [weak self] in
+            SceneDelegate.show(HomeTabBarViewController(), from: self?.view)
+        }
+        present(importVC, animated: true)
+    }
 }

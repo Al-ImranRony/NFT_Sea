@@ -21,6 +21,8 @@ class HomeTabBarViewController: UITabBarController {
     var isTabBarSizeUpdated = false
     
     
+    private lazy var barBackgroundView = UIImageView(image: getTabBarBGImage())
+
     override func viewDidLoad() {
         super.viewDidLoad()
         
@@ -31,8 +33,6 @@ class HomeTabBarViewController: UITabBarController {
     
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
-        
-        print("Tab bar: view will appear called")
         
         if isAlreadyLoaded { return }
         isAlreadyLoaded = true
@@ -60,10 +60,9 @@ class HomeTabBarViewController: UITabBarController {
         
 //        UITabBar.appearance().unselectedItemTintColor = UIColor(red: 122/255, green: 54/255, blue: 247/255, alpha: 1)
 
-        let bgImageView = UIImageView(image: getTabBarBGImage())
-        bgImageView.frame = tabBar.bounds
-        tabBar.addSubview(bgImageView)
-        tabBar.sendSubviewToBack(bgImageView)
+        if barBackgroundView.superview == nil { tabBar.addSubview(barBackgroundView) }
+        barBackgroundView.frame = tabBar.bounds
+        tabBar.sendSubviewToBack(barBackgroundView)
         
         tabBar.itemPositioning = .fill
         tabBar.itemSpacing = UIScreen.main.bounds.width/6
@@ -106,37 +105,32 @@ class HomeTabBarViewController: UITabBarController {
         navHomeVC.tabBarItem.image?.withRenderingMode(.alwaysOriginal)
         navHomeVC.tabBarItem.titlePositionAdjustment = getTextBottomSpace()
         
-        let myNFTsVC = MYNFTsViewController()
+        let myNFTsVC = AllNFTsViewController(source: .owned)
+        myNFTsVC.view.backgroundColor = Theme.background
+        myNFTsVC.navigationItem.title = "My NFTs"
         let navMyNFTsVC = UINavigationController(rootViewController: myNFTsVC)
         navMyNFTsVC.tabBarItem.image = UIImage(named: "myNFTsTabIcon")
         //navThirdTabVC.tabBarItem.selectedImage = UIImage(named: "MyLogosTabIconSelected")
 //        navMyNFTsVC.tabBarItem.imageInsets = getTabBarItemImageInsets()
-        navMyNFTsVC.isNavigationBarHidden = true
         navMyNFTsVC.tabBarItem.title = "NFTs"
         navMyNFTsVC.tabBarItem.setTitleTextAttributes(textAttributes, for: .normal)
         navMyNFTsVC.tabBarItem.image?.withRenderingMode(.alwaysOriginal)
         navMyNFTsVC.tabBarItem.titlePositionAdjustment = getTextBottomSpace()
         
-        let createNFTVC = CreateNFTViewController()
-        let navCreateNFTVC = UINavigationController(rootViewController: createNFTVC)
-//        navCreateNFTVC.tabBarItem.image = UIImage(named: "createIcon")
-        navCreateNFTVC.tabBarItem.imageInsets = getCreateButtonIconInsets()
-//        navcreateNFTVC.isNavigationBarHidden = true
-//        navcreateNFTVC.tabBarItem.title = " "
-//        navcreateNFTVC.tabBarItem.image?.withRenderingMode(.alwaysOriginal)
-//        navcreateNFTVC.tabBarItem.titlePositionAdjustment = getTextBottomSpace()
+        // Holds the space under the floating Create button, which opens the Create screen instead.
+        let navCreateNFTVC = UIViewController()
+        navCreateNFTVC.tabBarItem.isEnabled = false
         
-        
-        let thirdTabVC = ThirdTab()
+        let thirdTabVC = AllNFTsViewController(source: .latest)
+        thirdTabVC.view.backgroundColor = Theme.background
+        thirdTabVC.navigationItem.title = "Latest mints"
         let navThirdTabVC = UINavigationController(rootViewController: thirdTabVC)
-        navThirdTabVC.isNavigationBarHidden = true
         navThirdTabVC.tabBarItem.image = UIImage(named: "starIcon")
         //navThirdTabVC.tabBarItem.selectedImage = UIImage(named: "MyLogosTabIconSelected")
 //        navThirdTabVC.tabBarItem.imageInsets = getTabBarItemImageInsets()
-        navThirdTabVC.tabBarItem.title = "ThirdTab"
+        navThirdTabVC.tabBarItem.title = "Latest"
 //        navThirdTabVC.tabBarItem.imageInsets = getTabBarItemImageInsets()
         navThirdTabVC.tabBarItem.setTitleTextAttributes(textAttributes, for: .normal)
-        navThirdTabVC.isNavigationBarHidden = true
         navThirdTabVC.tabBarItem.titlePositionAdjustment = getTextBottomSpace()
         
         let profileVC = storyBoard.instantiateViewController(withIdentifier: "profileVC")
@@ -168,41 +162,6 @@ class HomeTabBarViewController: UITabBarController {
         return UIOffset(horizontal: 12, vertical: 12)
     }
     
-    private func getCreateButtonIconInsets() -> UIEdgeInsets {
-//        return UIEdgeInsets(top: 2, left: 0, bottom: 2, right: 0)
-        let deviceType = DeviceHandler.getDeviceType()
-        switch deviceType {
-        case .DeviceModel2XIpad9:
-            if #available(iOS 11.0, *) {
-
-                return UIEdgeInsets(top: -8, left: 10, bottom: 8,  right: -10)
-            } else {
-
-                return UIEdgeInsets(top: 0, left: 0, bottom: 0,  right: 0)
-            }
-        case .DeviceModel2XIpad10:
-            if #available(iOS 11.0, *) {
-
-                return UIEdgeInsets(top: -10, left: 8, bottom: 10, right: -8)
-            } else {
-
-                return UIEdgeInsets(top: 0, left: 0, bottom: 0,  right: 0)
-            }
-        case .DeviceModel2XIpad11:
-            return UIEdgeInsets(top: -8, left: 12, bottom: 8, right: -12)
-            
-        case .DeviceModel2XIpad12:
-            if #available(iOS 11.0, *) {
-
-                return UIEdgeInsets(top: -8, left: 12, bottom: 8, right: -12)
-            } else {
-                return UIEdgeInsets(top: 10, left: 0, bottom: -10,  right: 0)
-            }
-        default:
-            return UIEdgeInsets(top: -2, left: 0, bottom: 2, right: 0)
-        }
-    }
-    
     private func getTextBottomSpace() -> UIOffset {
         if (DeviceHandler.isIpad()) {
             return UIOffset(horizontal: 0, vertical: 5)
@@ -216,8 +175,7 @@ class HomeTabBarViewController: UITabBarController {
 
 extension HomeTabBarViewController : CreateNFTTabBarDelegate {
     func createButtonPressed() {
-        print("Create Button Pressed! ")
-        let createNFTVC = CreateNFTViewController()
+        let createNFTVC = CreateNFTViewController { [weak self] in self?.selectedIndex = 1 }
         let navCreateNFTVC = UINavigationController(rootViewController: createNFTVC)
         self.present(navCreateNFTVC, animated: true, completion: nil)
     }
@@ -225,7 +183,6 @@ extension HomeTabBarViewController : CreateNFTTabBarDelegate {
 
 extension HomeTabBarViewController: UITabBarControllerDelegate {
     func tabBarController(_ tabBarController: UITabBarController, shouldSelect viewController: UIViewController) -> Bool {
-
-        return true
+        return viewController.tabBarItem.isEnabled
     }
 }

@@ -24,7 +24,8 @@ class TrendingTableViewCell: UITableViewCell, UICollectionViewDelegate, UICollec
     func configure(with model: [Model]) {
         self.trendingCollectionModel = model
         trendingCollectionView.reloadData()
-        seeAllButton.titleLabel?.font = UIFont(name: "SourceSansPro-Regular", size: 12)
+        // There is no full list to open until the marketplace exists.
+        seeAllButton.isHidden = true
     }
     
     
@@ -42,7 +43,6 @@ class TrendingTableViewCell: UITableViewCell, UICollectionViewDelegate, UICollec
     }
     
     @IBAction func didPressRightIndicator(_ sender: Any) {
-        print("Hot collections will be shown...")
     }
     
     
@@ -58,8 +58,6 @@ class TrendingTableViewCell: UITableViewCell, UICollectionViewDelegate, UICollec
     }
     
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
-        print("Name: ", trendingCollectionModel[indexPath.row].itemName)
-        print("Price: ", trendingCollectionModel[indexPath.row].priceTag)
     }
     
     func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexpath: IndexPath) -> CGSize {

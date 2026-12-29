@@ -30,7 +30,7 @@ class NewItemCollectionViewCell: UICollectionViewCell {
     public func configure(with model: Model) {
         self.itemImageView.image = UIImage(named: model.itemImageName)
         self.itemNameLabel.text = model.itemName
-        self.priceTagLabel.text = "0.002ETH"
+        self.priceTagLabel.text = model.priceTag
 //        self.ownerNameLabel.text = model.categoryName
     }
 
