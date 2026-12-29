@@ -1,0 +1,15 @@
+{
+  "name": "nft-sea-contracts",
+  "private": true,
+  "scripts": {
+    "test": "bun test",
+    "chain": "bun chain.js",
+    "deploy": "bun deploy.js"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.15.0",
+    "ganache": "7.9.2",
+    "solc": "0.8.28"
+  }
+}
